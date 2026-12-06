@@ -1,2 +1,1 @@
-# finance-unfiltered-shorts
-Video files for Finance Unfiltered YouTube Shorts
+Finance Unfiltered Shorts media
