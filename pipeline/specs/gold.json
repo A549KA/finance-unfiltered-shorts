@@ -1,0 +1,11 @@
+{"accent":"#f5b301","kicker":"GOLD","date":"DEC 8, 2026","source":"TRADING ECONOMICS · WORLD GOLD COUNCIL · YAHOO FINANCE DATA · B-ROLL: PEXELS",
+ "ticker":["GOLD  ~$3,800","GOLD  ▼ ~30% FROM RECORD","GOLD  ▲ ~9% FROM NOV LOW","BTC  ▼ ~40% IN ONE MONTH","FED DECISION  DEC 9"],
+ "scenes":[
+  {"visual":"counter","bg":"gold_bars","bgDim":0.55,"text":"Gold has lost about 30% since its record.","say":"Gold has lost about thirty percent since its record.","hl":["lost","30%"],"hitOn":["lost"],"args":{"from":0,"to":-30,"suffix":"%","label":"GOLD · FROM 2026 RECORD","color":"#f5b301","dur":1.0}},
+  {"visual":"chart","bg":"gold_coins","bgDim":0.72,"text":"In January, it topped $5,500 an ounce.","say":"In January, it topped fifty five hundred dollars an ounce.","hl":["topped","$5,500"],"args":{"pts":[4328,4387,4553,4330,4501,4595,4980,4745,4980,5046,5081,5248,5159,5062,4575,4492,4680,4787,4880,4741,4644,4731,4562,4523,4593,4365,4239,4173,4096,4187,4114,4019,4071,4107,4400,4437,4681,4530,4477,4409,4425,4321,4162,4216,4181,4008,3899,4075,3886,3515,3640,3783,3818],"prefix":"$","decimals":0,"label":"GOLD · WEEKLY CLOSE","x0":"DEC 2025","x1":"DEC 2026","dur":2.4,"color":"#f5b301"}},
+  {"visual":"counter","bg":"gold_bars","bgFrom":4,"bgDim":0.7,"text":"Last month, it bottomed near $3,500.","say":"Last month, it bottomed near thirty five hundred dollars.","hl":["bottomed"],"hitOn":["bottomed"],"args":{"from":5595,"to":3515,"prefix":"$","label":"NOV 20 CLOSE","color":"#ff4d5a","dur":1.2}},
+  {"visual":"question","text":"Why? Rate hikes, and a strong dollar.","hl":["why?","rate","dollar."],"hitOn":["why?"]},
+  {"visual":"counter","bg":"btc_coins","bgDim":0.65,"text":"But as crypto crashed, gold bounced about 9%.","say":"But as crypto crashed, gold bounced about nine percent.","hl":["crashed,","bounced"],"hitOn":["bounced"],"args":{"from":3515,"to":3818,"prefix":"$","label":"REBOUND SINCE NOV LOW","color":"#21d07a","dur":1.2,"delay":0.9}},
+  {"visual":"alert","bg":"fed","bgDim":0.6,"text":"Next move? Watch the Fed and inflation.","hl":["fed","inflation."],"args":{"title":"NEXT FOR GOLD","lines":["Fed rate decisions","Inflation and the dollar"],"stamp":"WATCH","stampAt":1.8}},
+  {"visual":"outro","text":"Follow for money news that matters.","hl":["follow"],"args":{"line":"Money news in 30 seconds."},"hold":0.6}
+ ]}
