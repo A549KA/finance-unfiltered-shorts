@@ -35,20 +35,21 @@ def words_of(a, sr):
 NUM = {"0":"zero","1":"one","2":"two","3":"three","4":"four","5":"five","6":"six","7":"seven","8":"eight","9":"nine"}
 def toks(s): return [x for x in re.sub(r"[^a-z0-9 ]", " ", s.lower()).split() if x not in ("the", "a", "and")]
 def similar(heard, said):
-    h, s = toks(heard), toks(said)
+    h, s = toks(heard), toks(said.replace("%", " percent"))
+    h = h + [x for x in toks(heard.replace("%", " percent"))]
     if not s: return True
     hit = sum(1 for x in s if x in h or x.isdigit()); return hit / len(s) >= 0.85
 
 t = 0.0; scenes = []
 for i, sc in enumerate(spec["scenes"]):
     p = f"{W}/s{i:02d}.wav"; say = sc.get("say", sc["text"])
-    if not os.path.exists(p) or json.load(open(p + ".json"))["say"] != say:
+    if not os.path.exists(p + ".json") or json.load(open(p + ".json"))["say"] != say:
         best = None
         for tr in range(5):
             try: gemini_tts(say, p, spec.get("gvoice", "Charon"))
             except Exception as ex: print("tts retry", tr, ex, flush=True); time.sleep(10); continue
             a, sr = sf.read(p, dtype="float32"); heard = " ".join(w.word for w in words_of(a, sr))
-            if similar(heard, say): best = heard; break
+            if similar(heard, say) or similar(heard, sc['text']): best = heard; break
             print(f"  re-voice {i} (heard: {heard})", flush=True); time.sleep(2)
         json.dump({"say": say}, open(p + ".json", "w"))
     a, sr = sf.read(p, dtype="float32"); ad = len(a) / sr
@@ -86,7 +87,7 @@ if snap:
     for k, im in enumerate(ims): sheet.paste(im, ((k % 6) * 360, (k // 6) * 640))
     sheet.save(f"{W}/sheet.png"); print("sheet", f"{W}/sheet.png"); sys.exit(0)
 
-subprocess.run(["npx", "remotion", "render", "src/index.ts", "News", f"{W}/silent.mp4", f"--browser-executable={CHROME}", "--concurrency=2", "--codec=h264", "--crf=18", "--log=error"], cwd=R, check=True)
+subprocess.run(["npx", "remotion", "render", "src/index.ts", "News", f"{W}/silent.mp4", f"--browser-executable={CHROME}", "--concurrency=1", "--codec=h264", "--crf=18", "--log=error", "--offthreadvideo-cache-size-in-bytes=268435456"], cwd=R, check=True)
 
 # ---- audio ----
 N = int((total + 0.2) * SR); out = np.zeros(N, np.float32); rng = np.random.default_rng(3)
