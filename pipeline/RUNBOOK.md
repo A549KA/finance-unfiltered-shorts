@@ -24,8 +24,13 @@ Chrome for Remotion: /opt/pw-browsers/chromium-1243/chrome-linux64/chrome
 ## Research
 WebSearch (extended), last 24-48h: bitcoin/crypto, stocks, Fed/rates, inflation/CPI, jobs, big money news. Up to 3 fresh stories with clear numbers, each confirmed in 2+ sources.
 
-## Upload
-git push the mp4 into folder n/ of A549KA/finance-unfiltered-shorts with the owner's fine-grained GitHub token (from chat, never written to disk). vidiq_video_upload(url=https://raw.githubusercontent.com/A549KA/finance-unfiltered-shorts/main/n/<file>) -> vidiq_social_post_draft_create (YouTube UC-AUqxKMWeLO_LaWZCwokRg, categoryId 25, tags, description with sources + "not financial advice", privacy private + publishAt) -> vidiq_social_post_publish. Max 3 YouTube uploads/day (resets 08:00 UTC). Scheduled YouTube times cannot be changed through vidIQ afterwards.
+## Upload (direct YouTube Data API, since Dec 7)
+Use yt.py with env YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH (OAuth client "FU Uploader" in Google Cloud project "unfiltered finance"; values are in the chat, never on disk; refresh token is for Finance Unfiltered UC-AUqxKMWeLO_LaWZCwokRg, from the "bo mail" account).
+- yt.py upload <mp4> <meta.json>  (meta: title, description with sources + "not financial advice", tags, categoryId 25, publishAt ISO UTC)
+- yt.py set <id> privacy private|public   or   yt.py set <id> publishAt <ISO>  (schedules CAN be changed now)
+- yt.py list 40
+Quota: 10,000 units/day, an upload costs ~1,600, so about 6 uploads/day. No GitHub/vidIQ step needed for uploads anymore (GitHub repo still holds code + mp4 backups).
+News timing: most urgent story within ~1-2 h; others spread over the next day at 09:00-10:00 or 15:30 UTC. Evergreen Shorts already at 17:00 UTC Dec 7-17.
 
 ## Report + next run
 Turkish SendUserMessage with links/titles/times. Then send_later for tomorrow 11:30 Europe/Istanbul.
