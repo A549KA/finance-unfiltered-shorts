@@ -1,0 +1,151 @@
+{
+ "accent": "#76b900",
+ "kicker": "BREAKING",
+ "date": "DEC 8, 2026",
+ "source": "NVIDIA SEC FILING (NT 10-Q) \u00b7 BLOOMBERG \u00b7 YAHOO FINANCE DATA \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "NVDA  \u25bc 5.7% MON",
+  "NVDA  \u25bc 7.8% FRI",
+  "NVDA  $130.87",
+  "NASDAQ  23,826  \u25bc1.5%",
+  "10-Q DUE  ~DEC 9"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "chip",
+   "bgDim": 0.6,
+   "text": "Nvidia just missed a key SEC deadline.", "say": "Nvidia just missed a key S E C deadline.",
+   "hl": [
+    "missed",
+    "deadline"
+   ],
+   "hitOn": [
+    "missed"
+   ],
+   "args": {
+    "from": 0,
+    "to": -13.1,
+    "decimals": 1,
+    "suffix": "%",
+    "label": "NVDA \u00b7 FRI + MON",
+    "color": "#ff4d5a",
+    "dur": 1.0,
+    "delay": 0.5
+   }
+  },
+  {
+   "visual": "alert",
+   "bg": "office_empty",
+   "bgDim": 0.6,
+   "text": "Its quarterly report to the SEC is late.",
+   "say": "Its quarterly report to the S E C is late.",
+   "hl": [
+    "late."
+   ],
+   "hitOn": [
+    "late."
+   ],
+   "args": {
+    "title": "SEC FILING \u00b7 DEC 4",
+    "lines": [
+     "Form 10-Q: not filed on time",
+     "\"Material weaknesses\" in internal controls"
+    ],
+    "stamp": "LATE",
+    "stampAt": 1.6
+   }
+  },
+  {
+   "visual": "lock",
+   "bg": "servers",
+   "bgDim": 0.65,
+   "text": "The company found material weaknesses in its financial controls.",
+   "hl": [
+    "material",
+    "weaknesses"
+   ],
+   "hitOn": [
+    "weaknesses"
+   ],
+   "atOn": "weaknesses"
+  },
+  {
+   "visual": "chart",
+   "bg": "trading",
+   "bgDim": 0.75,
+   "text": "The stock fell 8% Friday and 6% Monday.",
+   "say": "The stock fell eight percent Friday, and six percent Monday.",
+   "hl": [
+    "8%",
+    "6%"
+   ],
+   "args": {
+    "pts": [
+     156.67,
+     151.72,
+     150.57,
+     138.81,
+     130.87
+    ],
+    "prefix": "$",
+    "decimals": 2,
+    "label": "NVDA \u00b7 DAILY CLOSE",
+    "x0": "DEC 1",
+    "x1": "DEC 7",
+    "dur": 1.8,
+    "color": "#ff4d5a"
+   }
+  },
+  {
+   "visual": "counter",
+   "bg": "chip",
+   "bgFrom": 5,
+   "bgDim": 0.7,
+   "text": "It's down over 40% since mid October.",
+   "say": "It's down over forty percent since mid October.",
+   "hl": [
+    "40%"
+   ],
+   "hitOn": [
+    "down"
+   ],
+   "args": {
+    "from": 226.32,
+    "to": 130.87,
+    "prefix": "$",
+    "decimals": 2,
+    "label": "NVDA \u00b7 OCT 12 \u2192 DEC 7",
+    "color": "#ff4d5a",
+    "dur": 1.2,
+    "delay": 0.4
+   }
+  },
+  {
+   "visual": "calendar",
+   "bg": "fed",
+   "bgDim": 0.65,
+   "text": "The filing is now expected by Wednesday. Same day as the Fed.",
+   "hl": [
+    "wednesday.",
+    "fed."
+   ],
+   "args": {
+    "top": "WED \u00b7 DEC",
+    "day": "9",
+    "label": "NVIDIA 10-Q + FED DECISION"
+   }
+  },
+  {
+   "visual": "outro",
+   "text": "Follow for money news that matters.",
+   "hl": [
+    "follow"
+   ],
+   "args": {
+    "line": "Money news in 30 seconds."
+   },
+   "hold": 0.6
+  }
+ ]
+}

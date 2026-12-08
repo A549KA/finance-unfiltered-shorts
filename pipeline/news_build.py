@@ -38,7 +38,7 @@ def similar(heard, said):
     h, s = toks(heard), toks(said.replace("%", " percent"))
     h = h + [x for x in toks(heard.replace("%", " percent"))]
     if not s: return True
-    hit = sum(1 for x in s if x in h or x.isdigit()); return hit / len(s) >= 0.85
+    miss = [x for x in s if len(x) >= 4 and not x.isdigit() and x not in h]; hit = sum(1 for x in s if x in h or x.isdigit()); return not miss and hit / len(s) >= 0.85
 
 t = 0.0; scenes = []
 for i, sc in enumerate(spec["scenes"]):

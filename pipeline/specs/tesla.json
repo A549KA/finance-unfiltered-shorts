@@ -1,0 +1,136 @@
+{
+ "accent": "#e82127",
+ "kicker": "BREAKING",
+ "date": "DEC 8, 2026",
+ "source": "TESLA FILING \u00b7 YAHOO FINANCE DATA \u00b7 STOCKTITAN \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "TSLA  \u25bc 10.4% MON",
+  "TSLA  $368",
+  "S&P 500  7,223  \u25bc1.0%",
+  "NASDAQ  23,826  \u25bc1.5%",
+  "FED DECISION  WED DEC 9"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "ev",
+   "bgDim": 0.6,
+   "text": "Tesla just dropped 10% in one day.",
+   "say": "Tesla just dropped ten percent in one day.",
+   "hl": [
+    "dropped",
+    "10%"
+   ],
+   "hitOn": [
+    "dropped"
+   ],
+   "args": {
+    "from": 0,
+    "to": -10.4,
+    "decimals": 1,
+    "suffix": "%",
+    "label": "TSLA \u00b7 MONDAY, DEC 7",
+    "dur": 1.0
+   }
+  },
+  {
+   "visual": "alert",
+   "bg": "rocket",
+   "bgDim": 0.6,
+   "text": "The reason? Tesla and SpaceX called off their merger.",
+   "hl": [
+    "called",
+    "merger."
+   ],
+   "hitOn": [
+    "off"
+   ],
+   "args": {
+    "title": "TESLA FILING \u00b7 DEC 7",
+    "lines": [
+     "Merger talks with SpaceX: ended",
+     "No agreement on terms, including valuation"
+    ],
+    "stamp": "DEAL OFF",
+    "stampAt": 2.0
+   }
+  },
+  {
+   "visual": "chart",
+   "bg": "ev",
+   "bgFrom": 5,
+   "bgDim": 0.75,
+   "text": "Shares had rallied on deal hopes. Then fell to $368.",
+   "say": "Shares had rallied on deal hopes. Then fell to three hundred sixty eight dollars.",
+   "hl": [
+    "rallied",
+    "$368."
+   ],
+   "args": {
+    "pts": [
+     380.14,
+     400.0,
+     413.73,
+     424.46,
+     424.59,
+     424.76,
+     410.65,
+     368.12
+    ],
+    "prefix": "$",
+    "decimals": 0,
+    "label": "TSLA \u00b7 DAILY CLOSE",
+    "x0": "NOV 25",
+    "x1": "DEC 7",
+    "dur": 2.2
+   }
+  },
+  {
+   "visual": "bars",
+   "bg": "trading",
+   "bgDim": 0.75,
+   "text": "Over $40 a share, gone in a single day.",
+   "say": "Over forty dollars a share, gone in a single day.",
+   "hl": [
+    "$40",
+    "gone"
+   ],
+   "args": {
+    "items": [
+     {
+      "label": "FRIDAY",
+      "value": 410.65,
+      "display": "$410.65",
+      "color": "#e8ecf3"
+     },
+     {
+      "label": "MONDAY",
+      "value": 368.12,
+      "display": "$368.12"
+     }
+    ]
+   }
+  },
+  {
+   "visual": "question",
+   "text": "Will the deal come back?",
+   "hl": [
+    "back?"
+   ],
+   "hitOn": [
+    "back?"
+   ]
+  },
+  {
+   "visual": "outro",
+   "text": "Follow for money news that matters.",
+   "hl": [
+    "follow"
+   ],
+   "args": {
+    "line": "Money news in 30 seconds."
+   },
+   "hold": 0.6
+  }
+ ]
+}
