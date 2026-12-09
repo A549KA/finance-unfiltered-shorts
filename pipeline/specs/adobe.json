@@ -1,0 +1,36 @@
+{
+ "accent": "#ff3b30",
+ "kicker": "JUST IN",
+ "date": "DEC 9, 2026",
+ "source": "ADOBE Q4 FY26 RELEASE · YAHOO FINANCE DATA · STOCKTITAN · B-ROLL: PEXELS",
+ "ticker": ["ADBE  ▼ 7.2% AFTER HOURS", "ADBE  $193", "AVGO  ▲ 1.7% AFTER HOURS", "FED  4.00–4.25%", "CPI  THU DEC 10"],
+ "scenes": [
+  {"visual": "counter", "bg": "designer", "bgDim": 0.6,
+   "text": "Record quarter. Stock down 7%.",
+   "say": "Record quarter. Stock down seven percent.",
+   "hl": ["Record", "7%."], "hitOn": ["down"],
+   "args": {"from": 0, "to": -7.2, "decimals": 1, "suffix": "%", "label": "ADOBE · AFTER HOURS, DEC 9", "dur": 1.0}},
+  {"visual": "alert", "bg": "designer", "bgFrom": 4, "bgDim": 0.7,
+   "text": "Adobe just made $6.87 billion in one quarter. A new record.",
+   "say": "Adobe just made six point eight seven billion dollars in one quarter. A new record.",
+   "hl": ["$6.87", "record."], "hitOn": ["record."],
+   "args": {"title": "ADOBE Q4 FY26 · DEC 9", "lines": ["Revenue: $6.87B, up 11%", "Beat its own targets"], "stamp": "RECORD", "stampAt": 2.2}},
+  {"visual": "bars", "bg": "office_empty", "bgDim": 0.75,
+   "text": "But next year's target tops out at $28.1 billion. Wall Street wanted about $29 billion.",
+   "say": "But next year's target tops out at twenty eight point one billion. Wall Street wanted about twenty nine billion.",
+   "hl": ["$28.1", "$29"],
+   "args": {"items": [
+     {"label": "WALL ST", "value": 29.0, "display": "~$29B", "color": "#e8ecf3"},
+     {"label": "ADOBE FY27", "value": 28.1, "display": "$28.1B"}]}},
+  {"visual": "chart", "bg": "trading", "bgDim": 0.78,
+   "text": "Now the stock is down over 40% this year.",
+   "say": "Now the stock is down over forty percent this year.",
+   "hl": ["40%"],
+   "args": {"pts": [333,294,268,258,249,243,244,256,244,238,203,225,250,263,286,238,241,259,238,226,208,193],
+     "prefix": "$", "decimals": 0, "label": "ADBE · 2026", "x0": "JAN", "x1": "DEC 9 AH", "dur": 2.2}},
+  {"visual": "question", "bg": "servers", "bgDim": 0.8,
+   "text": "The fear? AI doing the work you paid Adobe for. That's how a",
+   "say": "The fear? A I doing the work you paid Adobe for. That's how a",
+   "hl": ["AI", "fear?"], "hitOn": ["fear?"], "hold": 0.1}
+ ]
+}
