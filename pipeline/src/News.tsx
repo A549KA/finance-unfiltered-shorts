@@ -65,10 +65,10 @@ const Ticker: React.FC<{ items: string[] }> = ({ items }) => {
 };
 
 /* ---------------- captions ---------------- */
-const Captions: React.FC<{ sc: Scene }> = ({ sc }) => {
+const Captions: React.FC<{ sc: Scene; first?: boolean }> = ({ sc, first }) => {
   const t = useT(); const acc = React.useContext(ACC); const { fps } = useVideoConfig(); const f = useCurrentFrame();
   const chunks: Word[][] = []; let cur: Word[] = [];
-  sc.words.forEach((w) => { cur.push(w); if (cur.length >= 3 || /[.,?!:]$/.test(w.w)) { chunks.push(cur); cur = []; } });
+  const mx = first ? 6 : 3; sc.words.forEach((w) => { cur.push(w); if (cur.length >= mx || (!first && /[.,?!:]$/.test(w.w)) || (first && /[.?!]$/.test(w.w))) { chunks.push(cur); cur = []; } });
   if (cur.length) chunks.push(cur);
   if (!chunks.length) return null;
   let ci = 0; chunks.forEach((c, i) => { if (t >= c[0].s - 0.05) ci = i; });
@@ -77,7 +77,7 @@ const Captions: React.FC<{ sc: Scene }> = ({ sc }) => {
   return (
     <div style={{ position: "absolute", top: 1230, left: 60, right: 60, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "4px 22px", fontFamily: F }}>
       {ch.map((w, i) => {
-        const on = t >= w.s - 0.03; const k = spring({ frame: f - Math.round((w.s - 0.03) * fps), fps, config: { damping: 12, stiffness: 220 } });
+        const on = (first && ci === 0) || t >= w.s - 0.03; const k = (first && ci === 0) ? 1 : spring({ frame: f - Math.round((w.s - 0.03) * fps), fps, config: { damping: 12, stiffness: 220 } });
         const clean = w.w.replace(/[.,?!:]/g, "").toLowerCase();
         const isHl = hl.includes(clean);
         const active = t >= w.s - 0.03 && t < w.e + 0.08;
@@ -361,7 +361,7 @@ const SceneView: React.FC<{ sc: Scene; first?: boolean }> = ({ sc, first }) => {
       <AbsoluteFill style={{ transform: `translate(${shake}px, ${shake * 0.4}px) scale(${(1.18 - 0.18 * inK) * push})`, filter: inK < 1 ? `blur(${(1 - inK) * 14}px)` : undefined, opacity: Math.min(1, inK * 1.6) }}>
         <V a={sc.args || {}} />
       </AbsoluteFill>
-      <Captions sc={sc} />
+      <Captions sc={sc} first={first} />
       <AbsoluteFill style={{ background: "#fff", opacity: flash }} />
     </AbsoluteFill>
   );

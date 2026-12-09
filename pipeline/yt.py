@@ -19,7 +19,7 @@ if cmd == "upload":
     f, meta = sys.argv[2], json.load(open(sys.argv[3]))
     status = {"privacyStatus": "private", "publishAt": meta["publishAt"]} if meta.get("publishAt") else {"privacyStatus": meta.get("privacy", "public")}
     status["selfDeclaredMadeForKids"] = False
-    body = {"snippet": {"title": meta["title"], "description": meta["description"], "tags": meta.get("tags", []), "categoryId": str(meta.get("categoryId", 25))}, "status": status}
+    body = {"snippet": {"title": meta["title"], "description": meta["description"], "tags": meta.get("tags", []), "categoryId": str(meta.get("categoryId", 25)), "defaultLanguage": "en", "defaultAudioLanguage": "en"}, "status": status}
     size = os.path.getsize(f)
     r = api("POST", "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", body, tok, "application/json; charset=UTF-8", extra={"X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)})
     loc = r.headers["Location"]
