@@ -344,8 +344,8 @@ const Outro: React.FC<{ a: any }> = ({ a }) => {
 const VIS: Record<string, React.FC<{ a: any }>> = { coin: Coin, counter: Counter, chart: Chart, bars: Bars, alert: Alert, lock: Lock, shield: Shield, crowd: Crowd, calendar: Calendar, gauge: Gauge, cards: Cards, question: Question, media: Media, outro: Outro };
 
 /* ---------------- scene wrapper ---------------- */
-const SceneView: React.FC<{ sc: Scene }> = ({ sc }) => {
-  const f = useCurrentFrame(); const { fps } = useVideoConfig(); const t = f / fps;
+const SceneView: React.FC<{ sc: Scene; first?: boolean }> = ({ sc, first }) => {
+  const f0 = useCurrentFrame(); const { fps } = useVideoConfig(); const t = f0 / fps; const f = first ? 99 : f0;
   const V = VIS[sc.visual] || Counter;
   const inK = interpolate(f, [0, 9], [0, 1], { ...clamp, easing: ease });
   const push = 1 + t * 0.012;
@@ -367,6 +367,9 @@ const SceneView: React.FC<{ sc: Scene }> = ({ sc }) => {
   );
 };
 
+const Late: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const t = useT(); return <AbsoluteFill style={{ opacity: interpolate(t, [1.3, 1.8], [0, 1], clamp) }}>{children}</AbsoluteFill>;
+};
 export const News: React.FC<NewsProps> = (p) => {
   const { fps } = useVideoConfig();
   return (
@@ -376,12 +379,12 @@ export const News: React.FC<NewsProps> = (p) => {
         <Background />
         {p.scenes.map((sc, i) => (
           <Sequence key={i} from={Math.round(sc.start * fps)} durationInFrames={Math.round(sc.len * fps) + (i === p.scenes.length - 1 ? 30 : 0)}>
-            <SceneView sc={sc} />
+            <SceneView sc={sc} first={i === 0} />
           </Sequence>
         ))}
-        <Header kicker={p.kicker} date={p.date} total={p.total} />
-        <Ticker items={p.ticker} />
-        {p.source && <div style={{ position: "absolute", left: 56, top: 1170, fontFamily: F, fontWeight: 700, fontSize: 24, letterSpacing: "0.08em", color: "rgba(255,255,255,.45)" }}>SOURCE: {p.source}</div>}
+        <Late><Header kicker={p.kicker} date={p.date} total={p.total} />
+        <Ticker items={p.ticker} /></Late>
+        {p.source && <Late><div style={{ position: "absolute", left: 56, top: 1170, fontFamily: F, fontWeight: 700, fontSize: 24, letterSpacing: "0.08em", color: "rgba(255,255,255,.45)" }}>SOURCE: {p.source}</div></Late>}
         <Grain />
       </AbsoluteFill>
     </ACC.Provider>

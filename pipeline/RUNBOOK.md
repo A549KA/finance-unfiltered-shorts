@@ -21,6 +21,16 @@ Chrome for Remotion: /opt/pw-browsers/chromium-1243/chrome-linux64/chrome
 - Optional preview: --snap 1,4,8,... -> work/<Name>/sheet.png
 - 18-27 s, 7-9 scenes, number in scene 1, outro last.
 
+## Style rules (owner approved Dec 9, after analysis: most Shorts stall at 10-90 views, only curiosity/people hooks broke 1,000)
+- Scene 1 = curiosity or "you" hook in 3-6 words (e.g. "Your loans just got more expensive."), not a dry headline. Chrome (header/ticker/source) is hidden for the first 1.3 s automatically; scene 1 appears with no fade.
+- NO outro/subscribe scene. End on a line that loops into the first line (e.g. last: "Tomorrow's inflation number decides if..." -> first: "Your loans...").
+- Broad money + people + drama angles beat jargon (Fed/SEC filings): always say what it means for the viewer's money.
+- 15-22 s total.
+
+## Speed (owner: give news very, very early)
+- Checks: 08:30, 14:45 and 21:15 UTC every day (each run schedules the same slot for the next day with send_later).
+- Known events: pre-build the spec + b-roll before the release, run right after (Fed, CPI, jobs report, big earnings). Publish public immediately (no publishAt).
+
 ## Research
 WebSearch (extended), last 24-48h: bitcoin/crypto, stocks, Fed/rates, inflation/CPI, jobs, big money news. Up to 3 fresh stories with clear numbers, each confirmed in 2+ sources.
 
