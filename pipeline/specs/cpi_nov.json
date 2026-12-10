@@ -1,0 +1,35 @@
+{
+ "accent": "#ffb020",
+ "kicker": "JUST IN",
+ "date": "DEC 10, 2026",
+ "source": "BLS NOVEMBER CPI · MORNINGSTAR · KIPLINGER · B-ROLL: PEXELS",
+ "ticker": ["CPI  3.7% Y/Y", "CORE  2.9% Y/Y", "GASOLINE  ▼ 8.6% M/M", "FOOD AT HOME  ▲ 0.6% M/M", "FED  4.00–4.25%"],
+ "scenes": [
+  {"visual": "counter", "bg": "gas", "bgDim": 0.6,
+   "text": "Gas just got 8.6% cheaper.",
+   "say": "Gas just got eight point six percent cheaper.",
+   "hl": ["cheaper.", "8.6%"], "hitOn": ["cheaper."],
+   "args": {"from": 0, "to": -8.6, "decimals": 1, "suffix": "%", "label": "GASOLINE · NOVEMBER VS OCTOBER", "dur": 1.0}},
+  {"visual": "counter", "bg": "grocery", "bgDim": 0.65,
+   "text": "Groceries? Up 0.6% in a single month.",
+   "say": "Groceries? Up zero point six percent in a single month.",
+   "hl": ["Up", "0.6%"], "hitOn": ["Groceries?"],
+   "args": {"from": 0, "to": 0.6, "decimals": 1, "prefix": "+", "suffix": "%", "label": "FOOD AT HOME · NOVEMBER", "dur": 1.0}},
+  {"visual": "alert", "bg": "card", "bgDim": 0.75,
+   "text": "Overall, prices are still 3.7% higher than a year ago.",
+   "say": "Overall, prices are still three point seven percent higher than a year ago.",
+   "hl": ["3.7%", "higher"], "hitOn": ["higher"],
+   "args": {"title": "BLS · NOVEMBER CPI", "lines": ["All items: 3.7% over 12 months", "Shelter: +0.4% in November"], "stamp": "3.7%", "stampAt": 2.0}},
+  {"visual": "bars", "bg": "house", "bgDim": 0.78,
+   "text": "And core inflation climbed to 2.9%, from 2.6% in September.",
+   "say": "And core inflation climbed to two point nine percent, from two point six percent in September.",
+   "hl": ["2.9%", "climbed"],
+   "args": {"items": [
+     {"label": "SEPTEMBER", "value": 2.6, "display": "2.6%", "color": "#e8ecf3"},
+     {"label": "NOVEMBER", "value": 2.9, "display": "2.9%"}]}},
+  {"visual": "question", "bg": "fed", "bgDim": 0.8,
+   "text": "The Fed wants 2%. So don't celebrate yet, even if",
+   "say": "The Fed wants two percent. So don't celebrate yet, even if",
+   "hl": ["2%.", "celebrate"], "hitOn": ["celebrate"], "hold": 0.1}
+ ]
+}
