@@ -1,0 +1,126 @@
+{
+ "accent": "#cc092f",
+ "kicker": "JUST IN",
+ "date": "DEC 10, 2026",
+ "source": "BROADCOM Q4 FY26 RELEASE \u00b7 YAHOO FINANCE DATA \u00b7 INVESTING.COM \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "AVGO  \u25b2 AFTER EARNINGS",
+  "AVGO  $321",
+  "ADBE  \u25bc AFTER EARNINGS",
+  "CPI  TODAY 8:30 ET",
+  "FED  4.00\u20134.25%"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "chip",
+   "bgDim": 0.6,
+   "text": "AI chip sales: up 245%.",
+   "say": "A I chip sales. Up two hundred forty five percent.",
+   "hl": [
+    "245%."
+   ],
+   "hitOn": [
+    "percent."
+   ],
+   "args": {
+    "from": 0,
+    "to": 245,
+    "decimals": 0,
+    "prefix": "+",
+    "suffix": "%",
+    "label": "BROADCOM \u00b7 AI CHIP REVENUE",
+    "dur": 1.0
+   }
+  },
+  {
+   "visual": "alert",
+   "bg": "servers",
+   "bgDim": 0.7,
+   "text": "Broadcom just made $22.3 billion from AI chips in three months.",
+   "say": "Broadcom just made twenty two point three billion dollars from A I chips in three months.",
+   "hl": [
+    "$22.3",
+    "AI"
+   ],
+   "hitOn": [
+    "months."
+   ],
+   "args": {
+    "title": "BROADCOM Q4 FY26 \u00b7 DEC 9",
+    "lines": [
+     "Total revenue: $35.4B, up 97%",
+     "AI chips: $22.3B, up 245%"
+    ],
+    "stamp": "BEAT",
+    "stampAt": 2.4
+   }
+  },
+  {
+   "visual": "bars",
+   "bg": "servers",
+   "bgFrom": 5,
+   "bgDim": 0.78,
+   "text": "And next quarter? It expects $26 billion.",
+   "say": "And next quarter? It expects twenty six billion.",
+   "hl": [
+    "$26"
+   ],
+   "args": {
+    "items": [
+     {
+      "label": "Q3",
+      "value": 16.7,
+      "display": "$16.7B",
+      "color": "#e8ecf3"
+     },
+     {
+      "label": "Q4",
+      "value": 22.3,
+      "display": "$22.3B",
+      "color": "#e8ecf3"
+     },
+     {
+      "label": "Q1 GUIDE",
+      "value": 26.0,
+      "display": "$26B"
+     }
+    ]
+   }
+  },
+  {
+   "visual": "alert",
+   "bg": "trading",
+   "bgDim": 0.75,
+   "text": "Shares rose after the report.",
+   "hl": [
+    "rose"
+   ],
+   "hitOn": [
+    "report."
+   ],
+   "args": {
+    "title": "AVGO \u00b7 AFTER THE REPORT",
+    "lines": [
+     "Beat on revenue and profit",
+     "AI guide: $26B next quarter"
+    ],
+    "stamp": "UP",
+    "stampAt": 1.0
+   }
+  },
+  {
+   "visual": "question",
+   "bg": "chip",
+   "bgDim": 0.8,
+   "text": "Still think the AI boom is over? Look again.",
+   "hl": [
+    "over?"
+   ],
+   "hitOn": [
+    "over?"
+   ],
+   "hold": 0.1
+  }
+ ]
+}

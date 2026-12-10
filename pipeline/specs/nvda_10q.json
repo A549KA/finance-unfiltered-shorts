@@ -1,0 +1,168 @@
+{
+ "accent": "#76b900",
+ "kicker": "BREAKING",
+ "date": "DEC 10, 2026",
+ "source": "NVIDIA 10-Q \u00b7 CNBC \u00b7 YAHOO FINANCE \u00b7 AXIOS \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "NVDA  $133",
+  "NVDA  \u25b2 1.2% PRE-MARKET",
+  "NVDA  \u25bc 30% IN 2026",
+  "CPI  TODAY 8:30 ET",
+  "BTC  $48.2K"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "chip",
+   "bgDim": 0.6,
+   "text": "Nvidia's CEO now makes $1.",
+   "say": "Nvidia's C E O now makes one dollar.",
+   "hl": [
+    "$1."
+   ],
+   "hitOn": [
+    "dollar."
+   ],
+   "args": {
+    "from": 0,
+    "to": 1,
+    "decimals": 0,
+    "prefix": "$",
+    "label": "JENSEN HUANG \u00b7 BASE SALARY",
+    "dur": 0.6
+   }
+  },
+  {
+   "visual": "alert",
+   "bg": "servers",
+   "bgDim": 0.7,
+   "text": "It's in Nvidia's late quarterly report, filed under an hour before the deadline.",
+   "hl": [
+    "late",
+    "deadline."
+   ],
+   "hitOn": [
+    "deadline."
+   ],
+   "args": {
+    "title": "NVIDIA 10-Q \u00b7 DEC 9",
+    "lines": [
+     "Filed 4:41 PM ET",
+     "First late quarterly report since 2006"
+    ],
+    "stamp": "FILED",
+    "stampAt": 2.6
+   }
+  },
+  {
+   "visual": "cards",
+   "bg": "fed",
+   "bgDim": 0.78,
+   "text": "Three US agencies are investigating: the SEC, Justice and Commerce.",
+   "say": "Three U S agencies are investigating. The S E C, Justice, and Commerce.",
+   "hl": [
+    "Three",
+    "investigating:"
+   ],
+   "args": {
+    "items": [
+     {
+      "icon": "\ud83c\udfdb\ufe0f",
+      "label": "SEC",
+      "arrow": "!",
+      "at": 1.7
+     },
+     {
+      "icon": "\u2696\ufe0f",
+      "label": "Justice Dept.",
+      "arrow": "!",
+      "at": 2.4
+     },
+     {
+      "icon": "\ud83d\udce6",
+      "label": "Commerce Dept.",
+      "arrow": "!",
+      "at": 3.1
+     }
+    ]
+   }
+  },
+  {
+   "visual": "alert",
+   "bg": "office_empty",
+   "bgDim": 0.75,
+   "text": "And Nvidia admits its own financial controls were not effective.",
+   "hl": [
+    "not",
+    "effective."
+   ],
+   "hitOn": [
+    "effective."
+   ],
+   "args": {
+    "title": "NVIDIA 10-Q \u00b7 CONTROLS",
+    "lines": [
+     "Disclosure controls: not effective",
+     "Reported results: unchanged"
+    ],
+    "stamp": "NOT EFFECTIVE",
+    "stampAt": 2.2
+   }
+  },
+  {
+   "visual": "chart",
+   "bg": "trading",
+   "bgDim": 0.78,
+   "text": "The stock? Down almost 30% this year.",
+   "say": "The stock? Down almost thirty percent this year.",
+   "hl": [
+    "30%"
+   ],
+   "args": {
+    "pts": [
+     189,
+     183,
+     185,
+     196,
+     180,
+     174,
+     202,
+     196,
+     220,
+     208,
+     193,
+     212,
+     201,
+     220,
+     228,
+     229,
+     230,
+     216,
+     174,
+     153,
+     133
+    ],
+    "prefix": "$",
+    "decimals": 0,
+    "label": "NVDA \u00b7 2026",
+    "x0": "JAN",
+    "x1": "DEC 9",
+    "dur": 2.0
+   }
+  },
+  {
+   "visual": "question",
+   "bg": "chip",
+   "bgDim": 0.8,
+   "text": "Buy the dip or run? Remember:",
+   "hl": [
+    "dip",
+    "run?"
+   ],
+   "hitOn": [
+    "run?"
+   ],
+   "hold": 0.1
+  }
+ ]
+}
