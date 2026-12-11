@@ -1,0 +1,129 @@
+{
+ "accent": "#ff3b30",
+ "kicker": "BREAKING",
+ "date": "DEC 11, 2026",
+ "source": "KOREA EXCHANGE VIA SBS \u00b7 KBS/YONHAP \u00b7 THURSDAY TIMES \u00b7 YAHOO FINANCE DATA \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "KOSPI  5,064  \u25bc 5.36%",
+  "TAIEX  \u25bc 5.3%",
+  "NIKKEI  57,565  \u25bc 3.8%",
+  "S&P FUTURES  \u25bc 0.8%",
+  "BTC  $46.5K"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "seoul",
+   "bgDim": 0.6,
+   "text": "Korea just hit the emergency brake.",
+   "hl": [
+    "emergency",
+    "brake."
+   ],
+   "hitOn": [
+    "brake."
+   ],
+   "args": {
+    "from": 0,
+    "to": -5.36,
+    "decimals": 2,
+    "suffix": "%",
+    "label": "KOSPI \u00b7 DEC 11 CLOSE",
+    "dur": 1.0
+   }
+  },
+  {
+   "visual": "alert",
+   "bg": "seoul",
+   "bgFrom": 4,
+   "bgDim": 0.72,
+   "text": "Stocks fell so fast, the exchange slowed program trading minutes after the open.",
+   "hl": [
+    "fast,",
+    "slowed"
+   ],
+   "hitOn": [
+    "open."
+   ],
+   "args": {
+    "title": "KOREA EXCHANGE \u00b7 DEC 11",
+    "lines": [
+     "Sell-side 'sidecar' triggered",
+     "KOSPI closes at 5,064"
+    ],
+    "stamp": "SIDECAR",
+    "stampAt": 2.6
+   }
+  },
+  {
+   "visual": "bars",
+   "bg": "trading",
+   "bgDim": 0.8,
+   "text": "Taiwan fell 5.3%. Japan, 3.8%.",
+   "say": "Taiwan fell five point three percent. Japan, three point eight percent.",
+   "hl": [
+    "5.3%.",
+    "3.8%."
+   ],
+   "args": {
+    "items": [
+     {
+      "label": "KOREA",
+      "value": -5.36,
+      "display": "-5.36%",
+      "color": "#ff3b30"
+     },
+     {
+      "label": "TAIWAN",
+      "value": -5.3,
+      "display": "-5.3%",
+      "color": "#ff3b30"
+     },
+     {
+      "label": "JAPAN",
+      "value": -3.8,
+      "display": "-3.8%",
+      "color": "#ff3b30"
+     }
+    ]
+   }
+  },
+  {
+   "visual": "alert",
+   "bg": "servers",
+   "bgDim": 0.78,
+   "text": "The fear? Who pays for the AI boom, with more Fed hikes coming.",
+   "say": "The fear? Who pays for the A I boom, with more Fed hikes coming.",
+   "hl": [
+    "AI",
+    "hikes"
+   ],
+   "hitOn": [
+    "fear?"
+   ],
+   "args": {
+    "title": "WHY IT'S FALLING",
+    "lines": [
+     "Doubts over AI data center funding",
+     "Fed sees 2 more hikes in 2027"
+    ],
+    "stamp": "FEAR",
+    "stampAt": 2.4
+   }
+  },
+  {
+   "visual": "question",
+   "bg": "trader",
+   "bgDim": 0.8,
+   "text": "US futures are down again. Will Wall Street follow, or will",
+   "say": "U S futures are down again. Will Wall Street follow, or will",
+   "hl": [
+    "follow,"
+   ],
+   "hitOn": [
+    "follow,"
+   ],
+   "hold": 0.1
+  }
+ ]
+}

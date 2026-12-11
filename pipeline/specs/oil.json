@@ -1,0 +1,30 @@
+{
+ "accent": "#ffb020",
+ "kicker": "BREAKING",
+ "date": "DEC 11, 2026",
+ "source": "REUTERS VIA BLOOM PAKISTAN · POLITICAL.ORG · YAHOO FINANCE DATA · B-ROLL: PEXELS",
+ "ticker": ["US CRUDE  ▼ 5%", "WTI  UNDER $80", "BRENT  ▼", "GOLD  $3,731", "S&P FUTURES  ▼ 0.8%"],
+ "scenes": [
+  {"visual": "counter", "bg": "oil", "bgDim": 0.6,
+   "text": "Oil just dropped 5% overnight.",
+   "say": "Oil just dropped five percent overnight.",
+   "hl": ["dropped", "5%"], "hitOn": ["dropped"],
+   "args": {"from": 0, "to": -5.1, "decimals": 1, "suffix": "%", "label": "US CRUDE · DEC 11", "dur": 1.0}},
+  {"visual": "alert", "bg": "oil", "bgFrom": 5, "bgDim": 0.75,
+   "text": "Israel's parliament just voted Netanyahu out.",
+   "hl": ["Netanyahu", "out."], "hitOn": ["out."],
+   "args": {"title": "ISRAEL · KNESSET VOTE", "lines": ["Vote: 58 to 50", "New government: Gadi Eisenkot"], "stamp": "OUSTED", "stampAt": 1.8}},
+  {"visual": "alert", "bg": "fed", "bgDim": 0.78,
+   "text": "And the US House voted to rein in the war with Iran.",
+   "hl": ["House", "Iran."], "hitOn": ["Iran."],
+   "args": {"title": "U.S. HOUSE · DEC 10", "lines": ["Resolution to limit military action", "Traders bet on less risk to supply"], "stamp": "VOTE", "stampAt": 2.2}},
+  {"visual": "counter", "bg": "gas", "bgDim": 0.7,
+   "text": "US crude is now under $80 a barrel.",
+   "say": "U S crude is now under eighty dollars a barrel.",
+   "hl": ["under", "$80"],
+   "args": {"from": 82, "to": 77.7, "decimals": 2, "prefix": "$", "label": "WTI CRUDE · PER BARREL", "dur": 1.2}},
+  {"visual": "question", "bg": "gas", "bgFrom": 4, "bgDim": 0.8,
+   "text": "Cheaper gas could be next. But one headline can flip it, and",
+   "hl": ["Cheaper", "flip"], "hitOn": ["flip"], "hold": 0.1}
+ ]
+}
