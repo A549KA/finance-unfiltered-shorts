@@ -1,0 +1,117 @@
+{
+ "accent": "#f7931a",
+ "kicker": "SECURITY ALERT",
+ "date": "DEC 12, 2026",
+ "source": "DECRYPT \u00b7 YAHOO TECH \u00b7 GALAXY RESEARCH VIA TOKENPOST \u00b7 YAHOO FINANCE DATA \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "BTC  $48,056  \u25b2 2.9%",
+  "ETH  $1,472",
+  "LEDGER TAPROOT FLAW  1,211 BTC AT RISK",
+  "22 ADDRESSES DRAINED",
+  "FEAR & GREED  EXTREME FEAR"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "btc_coins",
+   "bgDim": 0.6,
+   "text": "Own a Ledger? Read this.",
+   "hl": [
+    "Ledger?",
+    "this."
+   ],
+   "hitOn": [
+    "Ledger?"
+   ],
+   "args": {
+    "from": 0,
+    "to": 1211,
+    "decimals": 0,
+    "suffix": " BTC",
+    "label": "POTENTIALLY EXPOSED",
+    "dur": 1.2
+   }
+  },
+  {
+   "visual": "alert",
+   "bg": "servers",
+   "bgDim": 0.72,
+   "text": "Older versions of Ledger's Bitcoin app signed Taproot transactions in a weak way.",
+   "say": "Older versions of Ledger's Bitcoin app signed Taproot transactions in a weak way.",
+   "hl": [
+    "Older",
+    "weak"
+   ],
+   "hitOn": [
+    "weak"
+   ],
+   "args": {
+    "title": "LEDGER \u00b7 CONFIRMED DEC 11",
+    "lines": [
+     "Affects Taproot (bc1p) addresses",
+     "Keys can be recovered from past signatures"
+    ],
+    "stamp": "FLAW",
+    "stampAt": 3.2
+   }
+  },
+  {
+   "visual": "alert",
+   "bg": "trading",
+   "bgDim": 0.78,
+   "text": "Galaxy found 22 addresses already emptied.",
+   "hl": [
+    "22",
+    "emptied."
+   ],
+   "hitOn": [
+    "emptied."
+   ],
+   "args": {
+    "title": "GALAXY RESEARCH",
+    "lines": [
+     "22 addresses drained: about 1.1 BTC",
+     "About 52,000 addresses potentially exposed"
+    ],
+    "stamp": "DRAINED",
+    "stampAt": 2.0
+   }
+  },
+  {
+   "visual": "alert",
+   "bg": "btc_coins",
+   "bgFrom": 5,
+   "bgDim": 0.78,
+   "text": "Ledger says recovery phrases are not affected. Its advice: update, then move Taproot funds.",
+   "hl": [
+    "update,",
+    "move"
+   ],
+   "hitOn": [
+    "move"
+   ],
+   "args": {
+    "title": "LEDGER'S GUIDANCE",
+    "lines": [
+     "Recovery phrases: not affected",
+     "Update the app, move Taproot funds"
+    ],
+    "stamp": "UPDATE",
+    "stampAt": 4.2
+   }
+  },
+  {
+   "visual": "question",
+   "bg": "servers",
+   "bgDim": 0.8,
+   "text": "Send this to anyone who owns a",
+   "hl": [
+    "Send"
+   ],
+   "hitOn": [
+    "Send"
+   ],
+   "hold": 0.1
+  }
+ ]
+}
