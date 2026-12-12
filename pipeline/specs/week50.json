@@ -1,0 +1,138 @@
+{
+ "accent": "#ff3b30",
+ "kicker": "WEEK IN MONEY",
+ "date": "DEC 7\u201311, 2026",
+ "source": "YAHOO FINANCE DATA \u00b7 CNBC \u00b7 INVESTRADE \u00b7 STOCKMARKETWATCH \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "S&P 500  7,066  \u25bc 3.2% WK",
+  "DOW  48,994  \u25bc 3.5% WK",
+  "NASDAQ  23,588  \u25bc 2.5% WK",
+  "WTI  $76.93  \u25bc 7% WK",
+  "FED  4.00\u20134.25%"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "trader",
+   "bgDim": 0.6,
+   "text": "Your money this week, in 15 seconds.",
+   "say": "Your money this week, in fifteen seconds.",
+   "hl": [
+    "money",
+    "15"
+   ],
+   "hitOn": [
+    "seconds."
+   ],
+   "args": {
+    "from": 0,
+    "to": -3.2,
+    "decimals": 1,
+    "suffix": "%",
+    "label": "S&P 500 \u00b7 THIS WEEK",
+    "dur": 1.0
+   }
+  },
+  {
+   "visual": "bars",
+   "bg": "trading",
+   "bgDim": 0.8,
+   "text": "Stocks had their worst week since November. The Dow fell 3.5%.",
+   "say": "Stocks had their worst week since November. The Dow fell three point five percent.",
+   "hl": [
+    "worst",
+    "3.5%."
+   ],
+   "args": {
+    "items": [
+     {
+      "label": "S&P 500",
+      "value": -3.2,
+      "display": "-3.2%",
+      "color": "#ff3b30"
+     },
+     {
+      "label": "NASDAQ",
+      "value": -2.5,
+      "display": "-2.5%",
+      "color": "#ff3b30"
+     },
+     {
+      "label": "DOW",
+      "value": -3.5,
+      "display": "-3.5%",
+      "color": "#ff3b30"
+     }
+    ]
+   }
+  },
+  {
+   "visual": "alert",
+   "bg": "fed",
+   "bgDim": 0.75,
+   "text": "The Fed raised rates and signaled two more hikes.",
+   "hl": [
+    "raised",
+    "two"
+   ],
+   "hitOn": [
+    "hikes."
+   ],
+   "args": {
+    "title": "FED \u00b7 DEC 9",
+    "lines": [
+     "Rates: 4.00\u20134.25%",
+     "Inflation still 3.7% a year"
+    ],
+    "stamp": "HIKE",
+    "stampAt": 1.8
+   }
+  },
+  {
+   "visual": "counter",
+   "bg": "oil",
+   "bgDim": 0.65,
+   "text": "Good news: oil dropped 7%. Gas could get cheaper.",
+   "say": "Good news: oil dropped seven percent. Gas could get cheaper.",
+   "hl": [
+    "Good",
+    "7%.",
+    "cheaper."
+   ],
+   "hitOn": [
+    "dropped"
+   ],
+   "args": {
+    "from": 0,
+    "to": -7,
+    "decimals": 0,
+    "suffix": "%",
+    "label": "US CRUDE \u00b7 THIS WEEK",
+    "dur": 1.0
+   }
+  },
+  {
+   "visual": "counter",
+   "bg": "chip",
+   "bgDim": 0.65,
+   "text": "And Nvidia lost 8% in five days.",
+   "say": "And Nvidia lost eight percent in five days.",
+   "hl": [
+    "Nvidia",
+    "8%"
+   ],
+   "hitOn": [
+    "lost"
+   ],
+   "args": {
+    "from": 0,
+    "to": -8.1,
+    "decimals": 1,
+    "suffix": "%",
+    "label": "NVDA \u00b7 THIS WEEK",
+    "dur": 1.0
+   },
+   "hold": 0.4
+  }
+ ]
+}
