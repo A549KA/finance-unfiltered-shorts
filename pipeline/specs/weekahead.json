@@ -1,0 +1,115 @@
+{
+ "accent": "#4fc3ff",
+ "kicker": "WEEK AHEAD",
+ "date": "DEC 14\u201318, 2026",
+ "source": "FIDELITY \u00b7 STOCKTITAN \u00b7 INVESTINGLIVE \u00b7 REUTERS POLL VIA GBAF \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "MON  ORACLE EARNINGS",
+  "TUE  PRODUCER PRICES",
+  "WED  RETAIL SALES",
+  "THU  ECB DECISION + MICRON",
+  "FRI  OPTIONS EXPIRATION"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "trader",
+   "bgDim": 0.6,
+   "text": "Five things could move your money this week.",
+   "say": "Five things could move your money this week.",
+   "hl": [
+    "Five",
+    "money"
+   ],
+   "hitOn": [
+    "Five"
+   ],
+   "args": {
+    "from": 0,
+    "to": 5,
+    "decimals": 0,
+    "label": "EVENTS TO WATCH \u00b7 DEC 14\u201318",
+    "dur": 0.8
+   }
+  },
+  {
+   "visual": "cards",
+   "bg": "trading",
+   "bgDim": 0.8,
+   "text": "Monday, Oracle earnings. Tuesday, producer prices. Wednesday, retail sales.",
+   "hl": [
+    "Oracle",
+    "prices.",
+    "sales."
+   ],
+   "args": {
+    "items": [
+     {
+      "icon": "\ud83d\udcbb",
+      "label": "Oracle earnings",
+      "arrow": "MON",
+      "at": 0.3
+     },
+     {
+      "icon": "\ud83c\udfed",
+      "label": "Producer prices",
+      "arrow": "TUE",
+      "at": 1.4
+     },
+     {
+      "icon": "\ud83d\uded2",
+      "label": "Retail sales",
+      "arrow": "WED",
+      "at": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "visual": "cards",
+   "bg": "fed",
+   "bgDim": 0.8,
+   "text": "Thursday, Europe's central bank is expected to hike, and Micron reports. Friday, a big options expiration.",
+   "hl": [
+    "hike,",
+    "Micron",
+    "options"
+   ],
+   "args": {
+    "items": [
+     {
+      "icon": "\ud83c\uddea\ud83c\uddfa",
+      "label": "ECB rate decision",
+      "arrow": "THU",
+      "at": 1.0
+     },
+     {
+      "icon": "\ud83d\udcbe",
+      "label": "Micron earnings",
+      "arrow": "THU",
+      "at": 3.0
+     },
+     {
+      "icon": "\ud83d\udcc5",
+      "label": "Options expiration",
+      "arrow": "FRI",
+      "at": 4.2
+     }
+    ]
+   }
+  },
+  {
+   "visual": "question",
+   "bg": "trader",
+   "bgDim": 0.8,
+   "text": "Save this, so you're ready, because",
+   "hl": [
+    "Save"
+   ],
+   "hitOn": [
+    "Save"
+   ],
+   "hold": 0.1
+  }
+ ]
+}
