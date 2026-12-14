@@ -1,0 +1,9 @@
+{"accent":"#ff5a36","kicker":"BREAKING","date":"DEC 14, 2026","source":"ORACLE 8-K VIA PR NEWSWIRE · MARKETSPEAKER · STOCKNOW · B-ROLL: PEXELS",
+"ticker":["ORACLE  REVENUE ▲ 38%","CLOUD INFRA ▲ 146%","FREE CASH FLOW  -$24.4B","BACKLOG  $638B","CAPEX  $90-95B"],
+"scenes":[
+{"visual":"counter","bg":"servers","bgDim":0.6,"text":"Oracle just burned $24 billion in three months.","say":"Oracle just burned twenty four billion dollars in three months.","hl":["burned","$24"],"hitOn":["burned"],"args":{"from":0,"to":24.4,"decimals":1,"prefix":"$","suffix":"B","label":"ORACLE CASH BURN · ONE QUARTER","dur":1.2}},
+{"visual":"alert","bg":"chip","bgDim":0.75,"text":"Tonight it reported a huge beat. Sales jumped 38%.","hl":["beat.","38%."],"hitOn":["38%."],"args":{"title":"ORACLE · Q2 FY27 · DEC 14","lines":["Revenue: $22.1 billion","Cloud infrastructure: up 146%"],"stamp":"BEAT","stampAt":2.2}},
+{"visual":"alert","bg":"servers","bgFrom":3,"bgDim":0.78,"text":"But building AI data centers costs far more than it earns.","hl":["costs","more"],"hitOn":["more"],"args":{"title":"THE CATCH","lines":["Free cash flow: negative $24.4B","Yearly spending plan: $90-95B"],"stamp":"BURN","stampAt":2.4}},
+{"visual":"counter","bg":"trading","bgDim":0.7,"text":"The upside: $638 billion in contracts still to come.","say":"The upside: six hundred thirty eight billion dollars in contracts still to come.","hl":["$638","contracts"],"args":{"from":523,"to":638,"decimals":0,"prefix":"$","suffix":"B","label":"ORACLE BACKLOG (RPO)","dur":1.2}},
+{"visual":"question","bg":"trader","bgDim":0.8,"text":"Can the cash catch up with the contracts? Watch tomorrow's open, and","hl":["cash","tomorrow's"],"hitOn":["cash"],"hold":0.1}
+]}
