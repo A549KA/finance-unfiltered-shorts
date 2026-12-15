@@ -1,0 +1,9 @@
+{"accent":"#ff3b30","kicker":"MARKETS","date":"DEC 15, 2026","source":"YAHOO FINANCE · BLOOMBERG VIA SWISSINFO · TECHFLOW · B-ROLL: PEXELS",
+"ticker":["NVIDIA  18-MONTH LOW","BITCOIN  UNDER $46K","10-YR YIELD  4.85%","ORACLE  BEAT ESTIMATES","AI STOCKS  UNDER PRESSURE"],
+"scenes":[
+{"visual":"counter","bg":"chip","bgDim":0.6,"text":"Nvidia just hit its lowest price in 18 months.","say":"Nvidia just hit its lowest price in eighteen months.","hl":["lowest","18"],"hitOn":["lowest"],"args":{"from":0,"to":18,"decimals":0,"suffix":" MONTHS","label":"NVIDIA · LOWEST CLOSE IN","dur":1.0}},
+{"visual":"alert","bg":"trading","bgDim":0.75,"text":"Investors fear AI is getting too expensive to build.","hl":["fear","expensive"],"hitOn":["expensive"],"args":{"title":"WALL STREET · DEC 15","lines":["Rates are still rising","AI data centers cost more to fund"],"stamp":"AI FEAR","stampAt":2.4}},
+{"visual":"alert","bg":"servers","bgDim":0.78,"text":"Even Oracle's big beat only got a small bounce.","hl":["Oracle's","small"],"hitOn":["small"],"args":{"title":"ORACLE · AFTER EARNINGS","lines":["Beat sales and profit estimates","Shares rose only a little"],"stamp":"RELIEF","stampAt":2.4}},
+{"visual":"alert","bg":"btc_coins","bgDim":0.75,"text":"And Bitcoin fell below $46,000.","say":"And Bitcoin fell below forty six thousand dollars.","hl":["Bitcoin","$46,000."],"hitOn":["$46,000."],"args":{"title":"BITCOIN · DEC 15","lines":["Below $46,000","Lowest in almost three years"],"stamp":"LOW","stampAt":2.0}},
+{"visual":"question","bg":"trader","bgDim":0.8,"text":"Buy the dip, or wait? Comment below, and","hl":["dip,","wait?"],"hitOn":["wait?"],"hold":0.1}
+]}
