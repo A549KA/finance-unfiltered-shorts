@@ -1,0 +1,8 @@
+{"accent":"#ff3b30","kicker":"BREAKING","date":"DEC 16, 2026","source":"BLOOMBERG VIA SWISSINFO · YAHOO FINANCE · INVESTINGLIVE · B-ROLL: PEXELS",
+"ticker":["NVIDIA  DOWN ~50% FROM RECORD","$2.9T  VALUE LOST","RECORD HIGH  $239.24 (OCT 6)","REPORT: CHINA CHIP SHIPMENTS PAUSED","NASDAQ 100  -0.9% TUESDAY"],
+"scenes":[
+{"visual":"counter","bg":"chip","bgDim":0.6,"text":"Nvidia just lost $2.9 trillion.","say":"Nvidia just lost two point nine trillion dollars.","hl":["lost","$2.9"],"hitOn":["lost"],"args":{"from":0,"to":2.9,"decimals":1,"prefix":"$","suffix":"T","label":"NVIDIA VALUE LOST SINCE OCTOBER","dur":1.0}},
+{"visual":"alert","bg":"trading","bgDim":0.75,"text":"Its stock is down about half from the October record.","hl":["half","record."],"hitOn":["half"],"args":{"title":"NVIDIA · OCT 6 TO DEC 15","lines":["Record high: $239.24","Now down about 50%"],"stamp":"-50%","stampAt":2.4}},
+{"visual":"alert","bg":"servers","bgDim":0.78,"text":"A new report says it paused some chip shipments to China.","hl":["report","China."],"hitOn":["China."],"args":{"title":"REPORTED · DEC 15","lines":["Some China-bound AI chips paused","Shares fell 3.6% Tuesday"],"stamp":"REPORT","stampAt":2.6}},
+{"visual":"question","bg":"trader","bgDim":0.8,"text":"Index funds own Nvidia too. Hold or sell? Comment below, and","hl":["Index","sell?"],"hitOn":["sell?"],"hold":0.1}
+]}

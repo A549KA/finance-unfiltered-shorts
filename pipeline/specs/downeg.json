@@ -1,0 +1,9 @@
+{"accent":"#ff3b30","kicker":"MARKETS","date":"DEC 16, 2026","source":"YAHOO FINANCE · BLOOMBERG VIA SWISSINFO · LONGBRIDGE · B-ROLL: PEXELS",
+"ticker":["DOW  -1.6% TUESDAY","DOW  NEGATIVE FOR 2026","ASIA  8-MONTH LOW","BITCOIN  UNDER $45K","10-YR YIELD  4.85%"],
+"scenes":[
+{"visual":"counter","bg":"nyse","bgDim":0.6,"text":"The Dow just wiped out its entire 2026 gain.","say":"The Dow just wiped out its entire twenty twenty six gain.","hl":["wiped","entire"],"hitOn":["wiped"],"args":{"from":0,"to":-1.6,"decimals":1,"suffix":"%","label":"DOW JONES · TUESDAY","dur":1.0}},
+{"visual":"alert","bg":"trading","bgDim":0.75,"text":"It's now down for the year.","hl":["down","year."],"hitOn":["year."],"args":{"title":"DOW JONES · YEAR TO DATE","lines":["Fell 1.6% on Tuesday","Now negative for 2026"],"stamp":"RED","stampAt":2.0}},
+{"visual":"alert","bg":"seoul","bgDim":0.78,"text":"Asian stocks hit an eight-month low overnight.","hl":["eight-month","low"],"hitOn":["low"],"args":{"title":"ASIA · WEDNESDAY","lines":["MSCI Asia Pacific: 8-month low","Rate worries, AI worries"],"stamp":"LOW","stampAt":2.2}},
+{"visual":"alert","bg":"btc_coins","bgDim":0.75,"text":"And Bitcoin slipped below $45,000.","say":"And Bitcoin slipped below forty five thousand dollars.","hl":["Bitcoin","$45,000."],"hitOn":["$45,000."],"args":{"title":"BITCOIN · DEC 16","lines":["Below $45,000","Near a three-year low"],"stamp":"DROP","stampAt":2.0}},
+{"visual":"question","bg":"trader","bgDim":0.8,"text":"Stay invested or move to cash? Comment below, and","hl":["invested","cash?"],"hitOn":["cash?"],"hold":0.1}
+]}
