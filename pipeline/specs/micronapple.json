@@ -1,0 +1,119 @@
+{
+ "accent": "#35e0a1",
+ "kicker": "BREAKING",
+ "date": "DEC 17, 2026",
+ "source": "SAXO \u00b7 LONGBRIDGE \u00b7 EURASIA BUSINESS NEWS \u00b7 AP \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "MICRON \u25b2 7.9%",
+  "S&P 500 \u25b2 1.2%",
+  "NASDAQ \u25b2 1.5%",
+  "NVIDIA \u25b2 3%",
+  "MICRON EARNINGS TONIGHT"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "chip",
+   "bgDim": 0.6,
+   "text": "Apple just committed $8.5 billion to Micron.",
+   "say": "Apple just committed eight point five billion dollars to Micron.",
+   "hl": [
+    "$8.5",
+    "Apple"
+   ],
+   "hitOn": [
+    "burned"
+   ],
+   "args": {
+    "from": 0,
+    "to": 8.5,
+    "decimals": 1,
+    "prefix": "$",
+    "suffix": "B",
+    "label": "APPLE \u2192 MICRON \u00b7 MEMORY CHIP DEAL",
+    "dur": 1.2
+   }
+  },
+  {
+   "visual": "alert",
+   "bg": "servers",
+   "bgDim": 0.75,
+   "text": "Micron jumped almost 8%, and the whole tech sector rallied.",
+   "hl": [
+    "8%",
+    "rallied"
+   ],
+   "hitOn": [
+    "38%."
+   ],
+   "args": {
+    "title": "WEDNESDAY \u00b7 DEC 16",
+    "lines": [
+     "Micron: up 7.9%",
+     "Nasdaq: up 1.5%"
+    ],
+    "stamp": "SURGE",
+    "stampAt": 2.2
+   },
+   "say": "Micron jumped almost eight percent, and the whole tech sector rallied."
+  },
+  {
+   "visual": "alert",
+   "bg": "trading",
+   "bgDim": 0.78,
+   "text": "The S&P 500 gained 1.2%, snapping a two-day slide.",
+   "hl": [
+    "1.2%",
+    "slide"
+   ],
+   "hitOn": [
+    "more"
+   ],
+   "args": {
+    "title": "WALL STREET REBOUND",
+    "lines": [
+     "S&P 500: up 1.2%",
+     "Nvidia: up about 3%"
+    ],
+    "stamp": "REBOUND",
+    "stampAt": 2.4
+   },
+   "say": "The S and P five hundred gained one point two percent, snapping a two day slide."
+  },
+  {
+   "visual": "counter",
+   "bg": "chip",
+   "bgDim": 0.7,
+   "text": "Tonight, Micron reports. Its own forecast: $61.5 billion in revenue.",
+   "say": "Tonight, Micron reports earnings. Its own forecast is sixty one point five billion dollars in revenue.",
+   "hl": [
+    "$61.5",
+    "Tonight"
+   ],
+   "args": {
+    "from": 0,
+    "to": 61.5,
+    "decimals": 1,
+    "prefix": "$",
+    "suffix": "B",
+    "label": "MICRON REVENUE FORECAST \u00b7 REPORTS TONIGHT",
+    "dur": 1.2
+   }
+  },
+  {
+   "visual": "question",
+   "bg": "trader",
+   "bgDim": 0.8,
+   "text": "Micron tonight: beat or miss? Tell me below, and",
+   "hl": [
+    "beat",
+    "miss"
+   ],
+   "hitOn": [
+    "beat"
+   ],
+   "hold": 0.1,
+   "say": "Micron tonight: beat or miss? Tell me below, and"
+  }
+ ]
+}
