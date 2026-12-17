@@ -1,0 +1,119 @@
+{
+ "accent": "#35e0a1",
+ "kicker": "BREAKING",
+ "date": "DEC 17, 2026",
+ "source": "MICRON PRESS RELEASE \u00b7 24/7 WALL ST \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "MICRON REVENUE  $63.6B",
+  "VS GUIDANCE  $61.5B",
+  "EPS  $39.93 VS $38.32 EST",
+  "NEXT QTR GUIDE  $68B",
+  "BUYBACK  +$36B"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "chip",
+   "bgDim": 0.6,
+   "text": "Micron just made $63.6 billion in one quarter.",
+   "say": "Micron just made sixty three point six billion dollars in one quarter.",
+   "hl": [
+    "$63.6",
+    "one"
+   ],
+   "hitOn": [
+    "burned"
+   ],
+   "args": {
+    "from": 0,
+    "to": 63.6,
+    "decimals": 1,
+    "prefix": "$",
+    "suffix": "B",
+    "label": "MICRON \u00b7 ONE QUARTER REVENUE",
+    "dur": 1.2
+   }
+  },
+  {
+   "visual": "alert",
+   "bg": "servers",
+   "bgDim": 0.75,
+   "text": "A year ago, it made $13.6 billion. That's more than four times as much.",
+   "hl": [
+    "$13.6",
+    "four times"
+   ],
+   "hitOn": [
+    "38%."
+   ],
+   "args": {
+    "title": "MICRON \u00b7 FISCAL Q1 2027",
+    "lines": [
+     "Year ago: $13.6B",
+     "Now: $63.6B"
+    ],
+    "stamp": "RECORD",
+    "stampAt": 2.6
+   },
+   "say": "A year ago, it made thirteen point six billion dollars. That's more than four times as much."
+  },
+  {
+   "visual": "alert",
+   "bg": "trading",
+   "bgDim": 0.78,
+   "text": "It beat its own forecast and guided next quarter to $68 billion.",
+   "hl": [
+    "beat",
+    "$68"
+   ],
+   "hitOn": [
+    "more"
+   ],
+   "args": {
+    "title": "BEAT",
+    "lines": [
+     "Forecast was: $61.5B",
+     "Next quarter: $68B"
+    ],
+    "stamp": "BEAT",
+    "stampAt": 2.6
+   },
+   "say": "It beat its own forecast, and guided next quarter to sixty eight billion dollars."
+  },
+  {
+   "visual": "counter",
+   "bg": "chip",
+   "bgDim": 0.7,
+   "text": "It is also adding $36 billion to its stock buyback.",
+   "say": "It is also adding thirty six billion dollars to its stock buyback.",
+   "hl": [
+    "$36",
+    "buyback"
+   ],
+   "args": {
+    "from": 0,
+    "to": 36,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "B",
+    "label": "MICRON \u00b7 BUYBACK ADDED",
+    "dur": 1.2
+   }
+  },
+  {
+   "visual": "question",
+   "bg": "trader",
+   "bgDim": 0.8,
+   "text": "Micron tomorrow: up or down? Tell me below, and",
+   "hl": [
+    "up",
+    "down"
+   ],
+   "hitOn": [
+    "up"
+   ],
+   "hold": 0.1,
+   "say": "Micron tomorrow: up or down? Tell me below, and"
+  }
+ ]
+}
