@@ -1,0 +1,119 @@
+{
+ "accent": "#35e0a1",
+ "kicker": "BREAKING",
+ "date": "DEC 18, 2026",
+ "source": "YAHOO FINANCE \u00b7 MOTLEY FOOL \u00b7 TRADINGKEY \u00b7 BLOOMBERG VIA TIPRANKS \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "NASDAQ \u25b2 4.1%",
+  "S&P 500 \u25b2 3.2%",
+  "NVIDIA \u25b2 11.9%",
+  "DOW BACK IN THE GREEN FOR 2026",
+  "ANTHROPIC $17B CHIP TALKS (REPORTED)"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "trading",
+   "bgDim": 0.6,
+   "text": "The Nasdaq just jumped 4.1% in one day.",
+   "say": "The Nasdaq just jumped four point one percent in one day.",
+   "hl": [
+    "4.1%",
+    "one day"
+   ],
+   "hitOn": [
+    "burned"
+   ],
+   "args": {
+    "from": 0,
+    "to": 4.1,
+    "decimals": 1,
+    "prefix": "+",
+    "suffix": "%",
+    "label": "NASDAQ \u00b7 ONE DAY \u00b7 THURSDAY",
+    "dur": 1.2
+   }
+  },
+  {
+   "visual": "alert",
+   "bg": "chip",
+   "bgDim": 0.75,
+   "text": "Nvidia soared almost 12%, its best day in weeks.",
+   "hl": [
+    "12%",
+    "best"
+   ],
+   "hitOn": [
+    "38%."
+   ],
+   "args": {
+    "title": "THURSDAY \u00b7 DEC 17",
+    "lines": [
+     "Nvidia: up 11.9%",
+     "S&P 500: up 3.2%"
+    ],
+    "stamp": "SURGE",
+    "stampAt": 2.4
+   },
+   "say": "Nvidia soared almost twelve percent, its best day in weeks."
+  },
+  {
+   "visual": "alert",
+   "bg": "servers",
+   "bgDim": 0.78,
+   "text": "The spark: a report Anthropic is in talks to borrow $17 billion for Nvidia chips.",
+   "hl": [
+    "$17",
+    "talks"
+   ],
+   "hitOn": [
+    "more"
+   ],
+   "args": {
+    "title": "BLOOMBERG REPORT",
+    "lines": [
+     "Chip financing: $17B",
+     "Status: only in talks"
+    ],
+    "stamp": "REPORTED",
+    "stampAt": 2.8
+   },
+   "say": "The spark: a report that Anthropic is in talks to borrow seventeen billion dollars to buy Nvidia chips."
+  },
+  {
+   "visual": "alert",
+   "bg": "fed",
+   "bgDim": 0.7,
+   "text": "The Dow also climbed back into the green for 2026.",
+   "say": "The Dow also climbed back into the green for twenty twenty six.",
+   "hl": [
+    "Dow",
+    "green"
+   ],
+   "args": {
+    "title": "DOW \u00b7 2026",
+    "lines": [
+     "Tuesday: wiped out its gain",
+     "Thursday: back in the green"
+    ],
+    "stamp": "BACK",
+    "stampAt": 2.6
+   }
+  },
+  {
+   "visual": "question",
+   "bg": "trader",
+   "bgDim": 0.8,
+   "text": "AI rally is back, or a trap? Tell me below, and",
+   "hl": [
+    "back",
+    "trap"
+   ],
+   "hitOn": [
+    "trap"
+   ],
+   "hold": 0.1,
+   "say": "AI rally is back, or a trap? Tell me below, and"
+  }
+ ]
+}
