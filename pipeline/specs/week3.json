@@ -1,0 +1,119 @@
+{
+ "accent": "#35e0a1",
+ "kicker": "WEEK IN REVIEW",
+ "date": "DEC 18, 2026",
+ "source": "YAHOO FINANCE \u00b7 THESTREET \u00b7 SCHAEFFER'S \u00b7 INVESTING.COM \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "S&P 500 \u25b2 5.9% IN 3 DAYS",
+  "NASDAQ \u25b2 7.7%",
+  "DOW \u25b2 3.9%",
+  "RECORD $7.6T OPTIONS EXPIRY",
+  "S&P 500 CLOSE  7,301"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "trading",
+   "bgDim": 0.6,
+   "text": "The S&P 500 just gained almost 6% in three days.",
+   "say": "The S and P five hundred just gained almost six percent in three days.",
+   "hl": [
+    "6%",
+    "three days"
+   ],
+   "hitOn": [
+    "burned"
+   ],
+   "args": {
+    "from": 0,
+    "to": 5.9,
+    "decimals": 1,
+    "prefix": "+",
+    "suffix": "%",
+    "label": "S&P 500 \u00b7 TUESDAY CLOSE TO FRIDAY CLOSE",
+    "dur": 1.2
+   }
+  },
+  {
+   "visual": "alert",
+   "bg": "chip",
+   "bgDim": 0.75,
+   "text": "The Nasdaq is up 7.7%. The Dow, 3.9%.",
+   "hl": [
+    "7.7%",
+    "3.9%"
+   ],
+   "hitOn": [
+    "38%."
+   ],
+   "args": {
+    "title": "TUESDAY \u2192 FRIDAY",
+    "lines": [
+     "Nasdaq: up 7.7%",
+     "Dow: up 3.9%"
+    ],
+    "stamp": "REBOUND",
+    "stampAt": 2.4
+   },
+   "say": "The Nasdaq is up seven point seven percent. The Dow, three point nine."
+  },
+  {
+   "visual": "alert",
+   "bg": "servers",
+   "bgDim": 0.78,
+   "text": "And Friday was a record $7.6 trillion options expiration.",
+   "hl": [
+    "$7.6",
+    "record"
+   ],
+   "hitOn": [
+    "more"
+   ],
+   "args": {
+    "title": "TRIPLE WITCHING \u00b7 DEC 18",
+    "lines": [
+     "Options expiring: $7.6T",
+     "Size: largest on record"
+    ],
+    "stamp": "RECORD",
+    "stampAt": 2.8
+   },
+   "say": "And Friday was a record seven point six trillion dollar options expiration."
+  },
+  {
+   "visual": "alert",
+   "bg": "fed",
+   "bgDim": 0.7,
+   "text": "But the S&P 500 is still about 7% below its record.",
+   "say": "But the S and P five hundred is still about seven percent below its record high.",
+   "hl": [
+    "7%",
+    "record"
+   ],
+   "args": {
+    "title": "S&P 500 \u00b7 FRIDAY CLOSE",
+    "lines": [
+     "Close: 7,302",
+     "Record high: above 7,800"
+    ],
+    "stamp": "STILL BELOW",
+    "stampAt": 2.6
+   }
+  },
+  {
+   "visual": "question",
+   "bg": "trader",
+   "bgDim": 0.8,
+   "text": "Santa rally or fake out? Tell me below, and",
+   "hl": [
+    "Santa",
+    "fake"
+   ],
+   "hitOn": [
+    "fake"
+   ],
+   "hold": 0.1,
+   "say": "Santa rally or fake out? Tell me below, and"
+  }
+ ]
+}
