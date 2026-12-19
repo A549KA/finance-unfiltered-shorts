@@ -1,0 +1,119 @@
+{
+ "accent": "#f7931a",
+ "kicker": "CRYPTO",
+ "date": "DEC 19, 2026",
+ "source": "COINGLASS \u00b7 TOKENPOST \u00b7 CRYPTONEWS \u00b7 COINGECKO \u00b7 BLOOMBERG \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "BITCOIN  ~$47,000",
+  "FROM WED LOW  $42,507",
+  "ETHEREUM \u25b2 9% IN 24H",
+  "BITCOIN IN 2026  ~ -50%",
+  "FEAR & GREED  EXTREME FEAR"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "btc_coins",
+   "bgDim": 0.6,
+   "text": "Bitcoin just jumped 11% in three days.",
+   "say": "Bitcoin just jumped eleven percent in three days.",
+   "hl": [
+    "11%",
+    "three days"
+   ],
+   "hitOn": [
+    "burned"
+   ],
+   "args": {
+    "from": 0,
+    "to": 11,
+    "decimals": 0,
+    "prefix": "+",
+    "suffix": "%",
+    "label": "BITCOIN \u00b7 WEDNESDAY LOW TO SATURDAY",
+    "dur": 1.2
+   }
+  },
+  {
+   "visual": "alert",
+   "bg": "rocket",
+   "bgDim": 0.75,
+   "text": "From $42,500 on Wednesday to about $47,000 today.",
+   "hl": [
+    "$42,500",
+    "$47,000"
+   ],
+   "hitOn": [
+    "38%."
+   ],
+   "args": {
+    "title": "BITCOIN \u00b7 DEC 16 \u2192 DEC 19",
+    "lines": [
+     "Wednesday low: $42,507",
+     "Saturday: about $47,000"
+    ],
+    "stamp": "BOUNCE",
+    "stampAt": 2.6
+   },
+   "say": "From forty two thousand five hundred dollars on Wednesday, to about forty seven thousand today."
+  },
+  {
+   "visual": "alert",
+   "bg": "trading",
+   "bgDim": 0.78,
+   "text": "Ethereum did even better, up about 9% in 24 hours.",
+   "hl": [
+    "Ethereum",
+    "9%"
+   ],
+   "hitOn": [
+    "more"
+   ],
+   "args": {
+    "title": "ETHEREUM \u00b7 24 HOURS",
+    "lines": [
+     "Change: up about 9%",
+     "Price: about $1,560"
+    ],
+    "stamp": "SURGE",
+    "stampAt": 2.6
+   },
+   "say": "Ethereum did even better, jumping about nine percent in twenty four hours."
+  },
+  {
+   "visual": "alert",
+   "bg": "btc_coins",
+   "bgDim": 0.7,
+   "text": "But Bitcoin is still down about 50% this year.",
+   "say": "But Bitcoin is still down about fifty percent this year.",
+   "hl": [
+    "50%",
+    "still"
+   ],
+   "args": {
+    "title": "BITCOIN \u00b7 2026",
+    "lines": [
+     "This year: about -50%",
+     "Fear index: extreme fear"
+    ],
+    "stamp": "STILL DOWN",
+    "stampAt": 2.6
+   }
+  },
+  {
+   "visual": "question",
+   "bg": "trader",
+   "bgDim": 0.8,
+   "text": "Bitcoin bounce or bull trap? Tell me below, and",
+   "hl": [
+    "bounce",
+    "trap"
+   ],
+   "hitOn": [
+    "trap"
+   ],
+   "hold": 0.1,
+   "say": "Bitcoin bounce or bull trap? Tell me below, and"
+  }
+ ]
+}
