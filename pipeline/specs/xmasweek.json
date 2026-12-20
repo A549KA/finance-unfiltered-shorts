@@ -1,0 +1,119 @@
+{
+ "accent": "#ff5a36",
+ "kicker": "WEEK AHEAD",
+ "date": "DEC 21-25, 2026",
+ "source": "NEWSQUAWK \u00b7 TRADING ECONOMICS \u00b7 TRADINGKEY \u00b7 FXSTREET \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "3 FULL TRADING DAYS BEFORE CHRISTMAS",
+  "WED: PCE + Q3 GDP",
+  "CORE PCE EXPECTED +0.2%",
+  "THU: EARLY CLOSE 1 PM",
+  "FRI: MARKETS CLOSED"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "trading",
+   "bgDim": 0.6,
+   "text": "Wall Street has only 3 full trading days before Christmas.",
+   "say": "Wall Street has only three full trading days before Christmas.",
+   "hl": [
+    "3",
+    "Christmas"
+   ],
+   "hitOn": [
+    "burned"
+   ],
+   "args": {
+    "from": 0,
+    "to": 3,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "",
+    "label": "FULL TRADING DAYS BEFORE CHRISTMAS",
+    "dur": 1.2
+   }
+  },
+  {
+   "visual": "alert",
+   "bg": "fed",
+   "bgDim": 0.75,
+   "text": "Wednesday is the big one: inflation and growth data land together.",
+   "hl": [
+    "Wednesday",
+    "inflation"
+   ],
+   "hitOn": [
+    "38%."
+   ],
+   "args": {
+    "title": "WEDNESDAY \u00b7 DEC 23",
+    "lines": [
+     "PCE inflation (November)",
+     "Q3 GDP: final estimate"
+    ],
+    "stamp": "BIG DAY",
+    "stampAt": 2.6
+   },
+   "say": "Wednesday is the big one. Inflation and growth data land together."
+  },
+  {
+   "visual": "alert",
+   "bg": "grocery",
+   "bgDim": 0.78,
+   "text": "Economists expect core inflation to rise 0.2% in the month.",
+   "hl": [
+    "0.2%",
+    "core"
+   ],
+   "hitOn": [
+    "more"
+   ],
+   "args": {
+    "title": "PCE \u00b7 WHAT ECONOMISTS EXPECT",
+    "lines": [
+     "Core PCE: up 0.2% in month",
+     "Core PCE, yearly: 3.3%"
+    ],
+    "stamp": "WATCH",
+    "stampAt": 2.8
+   },
+   "say": "Economists expect core inflation to rise zero point two percent in the month."
+  },
+  {
+   "visual": "alert",
+   "bg": "office_empty",
+   "bgDim": 0.7,
+   "text": "Then Thursday closes at 1 PM, and Friday the market is shut.",
+   "say": "Then Thursday closes at one P M, and Friday the market is shut.",
+   "hl": [
+    "1 PM",
+    "shut"
+   ],
+   "args": {
+    "title": "CHRISTMAS WEEK",
+    "lines": [
+     "Thu Dec 24: closes 1 PM ET",
+     "Fri Dec 25: market closed"
+    ],
+    "stamp": "HOLIDAY",
+    "stampAt": 2.6
+   }
+  },
+  {
+   "visual": "question",
+   "bg": "trader",
+   "bgDim": 0.8,
+   "text": "Santa rally or Christmas dud? Tell me below, and",
+   "hl": [
+    "Santa",
+    "dud"
+   ],
+   "hitOn": [
+    "dud"
+   ],
+   "hold": 0.1,
+   "say": "Santa rally or Christmas dud? Tell me below, and"
+  }
+ ]
+}
