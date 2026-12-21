@@ -11,17 +11,27 @@ W = f"{R}/work/{name}"; os.makedirs(W, exist_ok=True)
 CHROME = "/opt/pw-browsers/chromium-1243/chrome-linux64/chrome"
 from faster_whisper import WhisperModel
 M = WhisperModel("small.en", compute_type="int8")
-LEAD, GAP = 0.12, 0.10
+LEAD, GAP = 0.12, (0.28 if spec.get("story") else 0.10)
 
 def gemini_tts(text, out, voice):
-    body = {"contents": [{"parts": [{"text": "Say fast and urgently, like a confident breaking news anchor: " + text}]}],
+    style = spec.get("tts_style", "Say fast and urgently, like a confident breaking news anchor: ")
+    body = {"contents": [{"parts": [{"text": style + text}]}],
             "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
     r = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent", data=json.dumps(body).encode(),
                                headers={"Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_KEY"]})
     d = json.load(urllib.request.urlopen(r, timeout=120)); pi = d["candidates"][0]["content"]["parts"][0]["inlineData"]
     pcm = np.frombuffer(base64.b64decode(pi["data"]), dtype=np.int16).astype(np.float32) / 32768
     nz = np.where(np.abs(pcm) > 0.01)[0]; pcm = pcm[max(0, nz[0] - 600): nz[-1] + 2400] if len(nz) else pcm
+    if spec.get("story"):
+        sil = np.abs(pcm) < 0.012; keep = np.ones(len(pcm), bool); run = 0; MAXS = int(0.38 * 24000)
+        for k in range(len(pcm)):
+            run = run + 1 if sil[k] else 0
+            if run > MAXS: keep[k] = False
+        pcm = pcm[keep]
     sf.write(out, pcm, 24000)
+    tp = spec.get("tempo")
+    if tp:
+        os.system(f'ffmpeg -y -loglevel error -i "{out}" -filter:a "atempo={tp}" "{out}.t.wav" && mv "{out}.t.wav" "{out}"')
 
 def to16(a, sr): return np.interp(np.arange(0, len(a), sr / 16000), np.arange(len(a)), a).astype("float32")
 class Wd:
@@ -73,7 +83,7 @@ for i, sc in enumerate(spec["scenes"]):
     t += length
 total = round(t + 0.4, 3)
 data = {"fps": 30, "total": total, "accent": spec.get("accent", "#ff2d3d"), "kicker": spec.get("kicker", "BREAKING"), "date": spec.get("date", ""),
-        "ticker": spec.get("ticker", []), "source": spec.get("source", ""), "scenes": [{k: v for k, v in s.items() if not k.startswith("_")} for s in scenes]}
+        "ticker": spec.get("ticker", []), "source": spec.get("source", ""), "story": bool(spec.get("story")), "scenes": [{k: v for k, v in s.items() if not k.startswith("_")} for s in scenes]}
 json.dump(data, open(f"{R}/src/news.json", "w"), indent=1); print("total", total, flush=True)
 
 if snap:
@@ -111,10 +121,10 @@ for s in scenes:
     a, sr = sf.read(s["_audio"], dtype="float32")
     if a.ndim > 1: a = a.mean(1)
     i = int((s["start"] + LEAD) * SR); voice[i:i + len(a)] += a[: max(0, N - i)]
-    put(whoosh(), max(0, s["start"] - 0.18), 0.25); put(hit(), s["start"] + 0.02, 0.35)
-    for h in s.get("hits", []): put(hit(), s["start"] + h, 0.75)
+    SG = 0.4 if spec.get("story") else 1.0; put(whoosh(), max(0, s["start"] - 0.18), 0.25 * SG); put(hit(), s["start"] + 0.02, 0.35 * SG)
+    for h in s.get("hits", []): put(hit(), s["start"] + h, 0.75 * SG)
     for w in s["words"]:
-        if w["w"].strip(".,?!:").lower() in [x.strip(".,?!:").lower() for x in s.get("hl", [])]: put(tick(), s["start"] + w["s"], 0.25)
+        if w["w"].strip(".,?!:").lower() in [x.strip(".,?!:").lower() for x in s.get("hl", [])]: put(tick(), s["start"] + w["s"], 0.25 * SG * (0 if spec.get("story") else 1))
 mus = spec.get("music", f"{R}/music/bed1.mp3")
 if os.path.exists(mus):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", mus, "-t", str(total + 0.3), "-ac", "1", "-ar", str(SR), f"{W}/bed.wav"], check=True)

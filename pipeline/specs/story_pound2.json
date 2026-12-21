@@ -1,0 +1,175 @@
+{
+ "accent": "#ffd166",
+ "kicker": "MONEY STORIES",
+ "date": "THE 1992 POUND CRASH",
+ "source": "BANK OF ENGLAND ACCOUNT \u00b7 WIKIPEDIA \u00b7 INSIDERTICKER \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "SEPT 16, 1992",
+  "RATES 10% \u2192 12% IN ONE MORNING",
+  "UK TREASURY COST: \u00a33.3B",
+  "SOROS PROFIT: ~$1B"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "trading",
+   "bgDim": 0.3,
+   "bgFrom": 0,
+   "text": "One man bet ten billion dollars against an entire country.",
+   "say": "One man bet ten billion dollars, against an entire country.",
+   "hl": [
+    "ten",
+    "billion"
+   ],
+   "args": {
+    "from": 0,
+    "to": 10,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "B",
+    "label": "HIS BET AGAINST BRITAIN",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "cash",
+   "bgDim": 0.3,
+   "bgFrom": 0,
+   "text": "And in a single day, he won.",
+   "say": "And in a single day, he won.",
+   "hl": [
+    "won"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "london",
+   "bgDim": 0.3,
+   "bgFrom": 0,
+   "text": "It's 1992. Britain has locked its currency to German money at a fixed price.",
+   "say": "It's nineteen ninety two. Britain has locked its currency to German money, at a fixed price.",
+   "hl": [
+    "1992",
+    "locked"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "chartred",
+   "bgDim": 0.3,
+   "bgFrom": 0,
+   "text": "But the price is too high, and everyone in the market knows it.",
+   "say": "But the price is too high, and everyone in the market knows it.",
+   "hl": [
+    "too",
+    "high"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "trader",
+   "bgDim": 0.35,
+   "bgFrom": 0,
+   "text": "One investor, George Soros, decides to bet that it will break.",
+   "say": "One investor, George Soros, decides to bet that it will break.",
+   "hl": [
+    "Soros",
+    "break"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "cash",
+   "bgDim": 0.3,
+   "bgFrom": 0,
+   "text": "So Britain fights back, burning through billions to prop up the pound.",
+   "say": "So Britain fights back, burning through billions to prop up the pound.",
+   "hl": [
+    "billions"
+   ]
+  },
+  {
+   "visual": "counter",
+   "bg": "clock",
+   "bgDim": 0.3,
+   "bgFrom": 0,
+   "text": "On September 16, it hikes interest rates from 10% to 12% in a single morning.",
+   "say": "On September sixteenth, it raises interest rates from ten percent to twelve percent, in a single morning.",
+   "hl": [
+    "12%"
+   ],
+   "args": {
+    "from": 10,
+    "to": 12,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "%",
+    "label": "UK INTEREST RATE, ONE MORNING",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "chartred",
+   "bgDim": 0.3,
+   "bgFrom": 0,
+   "text": "Then it announces 15%. The sellers don't even blink.",
+   "say": "Then it announces fifteen percent. The sellers don't even blink.",
+   "hl": [
+    "15%",
+    "blink"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "london",
+   "bgDim": 0.3,
+   "bgFrom": 4,
+   "text": "By that night, Britain gives up and pulls the pound out of the system.",
+   "say": "By that night, Britain gives up, and pulls the pound out of the system.",
+   "hl": [
+    "gives",
+    "up"
+   ]
+  },
+  {
+   "visual": "counter",
+   "bg": "cash",
+   "bgDim": 0.3,
+   "bgFrom": 4,
+   "text": "Soros walks away with about one billion dollars.",
+   "say": "Soros walks away with about one billion dollars.",
+   "hl": [
+    "billion"
+   ],
+   "args": {
+    "from": 0,
+    "to": 1,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "B",
+    "label": "REPORTED PROFIT IN ONE DAY",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "question",
+   "bg": "trader",
+   "bgDim": 0.5,
+   "bgFrom": 0,
+   "text": "Genius or villain? Tell me below, and",
+   "say": "Genius, or villain? Tell me below, and",
+   "hl": [
+    "Genius",
+    "villain"
+   ],
+   "hold": 0.1
+  }
+ ],
+ "story": true,
+ "gvoice": "Algenib",
+ "music": "/home/claude/remo/music/story1.mp3",
+ "tts_style": "Narrate like a gripping documentary storyteller. Calm, low, confident voice, steady pace, building suspense, with short dramatic pauses at the ellipses: ",
+ "tempo": 1.12
+}

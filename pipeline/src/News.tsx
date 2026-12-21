@@ -3,6 +3,7 @@ import {
   AbsoluteFill, Sequence, useCurrentFrame, useVideoConfig, interpolate, spring, Easing, staticFile, Img, OffthreadVideo, random,
 } from "remotion";
 
+const STORY = React.createContext(false);
 const F = "IT, 'Inter Tight', Inter, system-ui, sans-serif";
 const FontFace = () => (
   <style>{`@font-face{font-family:IT;src:url(${staticFile("InterTight.woff2")}) format('woff2');font-weight:100 900;}`}</style>
@@ -10,7 +11,7 @@ const FontFace = () => (
 
 type Word = { w: string; s: number; e: number };
 type Scene = { text: string; visual: string; args?: any; hl?: string[]; start: number; len: number; words: Word[]; hits?: number[]; bg?: string; bgDim?: number; bgFrom?: number };
-export type NewsProps = { fps: number; total: number; accent: string; kicker: string; date: string; ticker: string[]; source: string; scenes: Scene[] };
+export type NewsProps = { fps: number; total: number; accent: string; kicker: string; date: string; ticker: string[]; source: string; story?: boolean; scenes: Scene[] };
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const ease = Easing.bezier(0.16, 1, 0.3, 1);
@@ -74,6 +75,18 @@ const Captions: React.FC<{ sc: Scene; first?: boolean }> = ({ sc, first }) => {
   let ci = 0; chunks.forEach((c, i) => { if (t >= c[0].s - 0.05) ci = i; });
   const ch = chunks[ci];
   const hl = (sc.hl || []).map((x) => x.toLowerCase().replace(/[.,?!:]/g, ""));
+  const story = React.useContext(STORY);
+  if (story) {
+    return (
+      <div style={{ position: "absolute", top: 1290, left: 70, right: 70, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "6px 20px", fontFamily: F }}>
+        {ch.map((w, i) => {
+          const on = t >= w.s - 0.03; const k = spring({ frame: f - Math.round((w.s - 0.03) * fps), fps, config: { damping: 16, stiffness: 200 } });
+          const clean = w.w.replace(/[.,?!:]/g, "").toLowerCase(); const isHl = hl.includes(clean);
+          return (<span key={ci + "-" + i} style={{ fontSize: 84, fontWeight: 800, lineHeight: 1.12, letterSpacing: "-0.01em", color: isHl ? "#ffd166" : "#fff", opacity: on ? 1 : 0, transform: `translateY(${(1 - k) * 22}px)`, textShadow: "0 4px 22px rgba(0,0,0,.9), 0 0 3px rgba(0,0,0,1)" }}>{w.w.replace(/[,:]$/, "")}</span>);
+        })}
+      </div>
+    );
+  }
   return (
     <div style={{ position: "absolute", top: 1230, left: 60, right: 60, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "4px 22px", fontFamily: F }}>
       {ch.map((w, i) => {
@@ -351,7 +364,7 @@ const SceneView: React.FC<{ sc: Scene; first?: boolean }> = ({ sc, first }) => {
   const push = 1 + t * 0.012;
   let shake = 0; (sc.hits || []).forEach((h) => { const d = t - h; if (d >= 0 && d < 0.25) shake += Math.sin(d * 90) * 18 * (1 - d / 0.25); });
   const flash = interpolate(f, [0, 3], [0.35, 0], clamp);
-  const dim = sc.bgDim ?? 0.55;
+  const story = React.useContext(STORY); const dim = story ? Math.min(sc.bgDim ?? 0.3, 0.42) : (sc.bgDim ?? 0.55);
   return (
     <AbsoluteFill>
       {sc.bg && <AbsoluteFill style={{ transform: `scale(${1.12 - 0.06 * inK + t * 0.015})` }}>
@@ -370,10 +383,17 @@ const SceneView: React.FC<{ sc: Scene; first?: boolean }> = ({ sc, first }) => {
 const Late: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const t = useT(); return <AbsoluteFill style={{ opacity: interpolate(t, [1.3, 1.8], [0, 1], clamp) }}>{children}</AbsoluteFill>;
 };
+const StoryChrome: React.FC<{ kicker: string; total: number }> = ({ kicker, total }) => {
+  const t = useT();
+  return (<>
+    <div style={{ position: "absolute", bottom: 0, left: 0, height: 8, width: `${Math.min(1, t / total) * 100}%`, background: "#ffd166" }} />
+    <div style={{ position: "absolute", top: 70, left: 0, right: 0, textAlign: "center", fontFamily: F, fontWeight: 700, fontSize: 28, letterSpacing: "0.32em", color: "rgba(255,255,255,.7)", textShadow: "0 2px 12px rgba(0,0,0,.8)" }}>{kicker}</div>
+  </>);
+};
 export const News: React.FC<NewsProps> = (p) => {
   const { fps } = useVideoConfig();
   return (
-    <ACC.Provider value={p.accent}>
+    <ACC.Provider value={p.accent}><STORY.Provider value={!!p.story}>
       <AbsoluteFill style={{ background: "#05070d" }}>
         <FontFace />
         <Background />
@@ -382,11 +402,11 @@ export const News: React.FC<NewsProps> = (p) => {
             <SceneView sc={sc} first={i === 0} />
           </Sequence>
         ))}
-        <Late><Header kicker={p.kicker} date={p.date} total={p.total} />
-        <Ticker items={p.ticker} /></Late>
-        {p.source && <Late><div style={{ position: "absolute", left: 56, top: 1170, fontFamily: F, fontWeight: 700, fontSize: 24, letterSpacing: "0.08em", color: "rgba(255,255,255,.45)" }}>SOURCE: {p.source}</div></Late>}
+        {p.story ? <StoryChrome kicker={p.kicker} total={p.total} /> : <Late><Header kicker={p.kicker} date={p.date} total={p.total} />
+        <Ticker items={p.ticker} /></Late>}
+        {!p.story && p.source && <Late><div style={{ position: "absolute", left: 56, top: 1170, fontFamily: F, fontWeight: 700, fontSize: 24, letterSpacing: "0.08em", color: "rgba(255,255,255,.45)" }}>SOURCE: {p.source}</div></Late>}
         <Grain />
       </AbsoluteFill>
-    </ACC.Provider>
+    </STORY.Provider></ACC.Provider>
   );
 };

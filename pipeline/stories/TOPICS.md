@@ -1,5 +1,5 @@
 # Topic queue (mark DONE with video id)
-- DONE kgz... pound crash / Soros 1992 (story_pound)  [id filled on upload]
+- DONE V4WMVg1z8cM pound crash / Soros 1992 (story_pound2; v1 qWwMclhFsO4 private)
 - Nick Leeson & Barings Bank (233-year-old bank, collapsed 1995, sold for GBP 1)
 - Why a $1 a day rule becomes a fortune (compound interest personal)
 - How much McDonald's stock to earn $500/month (needs live price + dividend; compute, state assumptions)
