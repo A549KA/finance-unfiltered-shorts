@@ -1,0 +1,118 @@
+{
+ "accent": "#3aa0ff",
+ "kicker": "NASDAQ-100",
+ "date": "DEC 21, 2026",
+ "source": "NASDAQ \u00b7 QZ \u00b7 STOCKTITAN \u00b7 CRYPTOBRIEFING \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "EFFECTIVE BEFORE THE OPEN TODAY",
+  "IN: ANTHROPIC, GM, HILTON, KIMBERLY-CLARK, MEDLINE",
+  "OUT: COREWEAVE, DEXCOM, MICROCHIP, ALNYLAM, OLD DOMINION",
+  "200+ FUNDS TRACK THE INDEX"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "trading",
+   "bgDim": 0.6,
+   "text": "Five stocks join the Nasdaq-100 today, and five get kicked out.",
+   "say": "Five stocks join the Nasdaq a hundred today. And five get kicked out.",
+   "hl": [
+    "Five",
+    "kicked out"
+   ],
+   "hitOn": [
+    "burned"
+   ],
+   "args": {
+    "from": 0,
+    "to": 5,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "",
+    "label": "STOCKS JOIN THE NASDAQ-100 TODAY",
+    "dur": 1.2
+   }
+  },
+  {
+   "visual": "alert",
+   "bg": "servers",
+   "bgDim": 0.75,
+   "text": "Anthropic, G M, and Hilton are in.",
+   "hl": [
+    "Anthropic",
+    "in"
+   ],
+   "hitOn": [
+    "38%."
+   ],
+   "args": {
+    "title": "JOINING TODAY",
+    "lines": [
+     "Anthropic \u00b7 GM \u00b7 Hilton",
+     "Kimberly-Clark \u00b7 Medline"
+    ],
+    "stamp": "IN",
+    "stampAt": 2.4
+   },
+   "say": "Anthropic, G M, and Hilton are in. So are Kimberly-Clark and Medline."
+  },
+  {
+   "visual": "alert",
+   "bg": "chip",
+   "bgDim": 0.78,
+   "text": "CoreWeave, DexCom, and Microchip are out.",
+   "hl": [
+    "CoreWeave",
+    "out"
+   ],
+   "hitOn": [
+    "more"
+   ],
+   "args": {
+    "title": "REMOVED TODAY",
+    "lines": [
+     "CoreWeave \u00b7 DexCom \u00b7 Microchip",
+     "Alnylam \u00b7 Old Dominion"
+    ],
+    "stamp": "OUT",
+    "stampAt": 2.4
+   },
+   "say": "CoreWeave, DexCom, and Microchip are out. Along with two others."
+  },
+  {
+   "visual": "alert",
+   "bg": "office_empty",
+   "bgDim": 0.7,
+   "text": "Over 200 funds track this index, so they must follow.",
+   "say": "Over two hundred funds track this index. So they have to follow.",
+   "hl": [
+    "200",
+    "follow"
+   ],
+   "args": {
+    "title": "WHY IT MATTERS",
+    "lines": [
+     "200+ products track the index",
+     "Funds must buy in, sell out"
+    ],
+    "stamp": "FORCED",
+    "stampAt": 2.6
+   }
+  },
+  {
+   "visual": "question",
+   "bg": "trader",
+   "bgDim": 0.8,
+   "text": "Anthropic or CoreWeave, which one wins from here? Tell me below, and",
+   "hl": [
+    "Anthropic",
+    "CoreWeave"
+   ],
+   "hitOn": [
+    "CoreWeave"
+   ],
+   "hold": 0.1,
+   "say": "Anthropic or CoreWeave. Which one wins from here? Tell me below, and"
+  }
+ ]
+}
