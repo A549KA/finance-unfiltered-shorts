@@ -341,7 +341,7 @@ const Outro: React.FC<{ a: any }> = ({ a }) => {
   );
 };
 
-const VIS: Record<string, React.FC<{ a: any }>> = { coin: Coin, counter: Counter, chart: Chart, bars: Bars, alert: Alert, lock: Lock, shield: Shield, crowd: Crowd, calendar: Calendar, gauge: Gauge, cards: Cards, question: Question, media: Media, outro: Outro };
+const VIS: Record<string, React.FC<{ a: any }>> = { coin: Coin, counter: Counter, chart: Chart, bars: Bars, alert: Alert, lock: Lock, shield: Shield, crowd: Crowd, calendar: Calendar, gauge: Gauge, cards: Cards, question: Question, none: () => null, media: Media, outro: Outro };
 
 /* ---------------- scene wrapper ---------------- */
 const SceneView: React.FC<{ sc: Scene; first?: boolean }> = ({ sc, first }) => {

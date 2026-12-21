@@ -1,0 +1,136 @@
+{
+ "accent": "#f5b83d",
+ "kicker": "MONEY STORIES",
+ "date": "THE 1992 POUND CRASH",
+ "source": "BANK OF ENGLAND ACCOUNT \u00b7 WIKIPEDIA \u00b7 INSIDERTICKER \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "SEPT 16, 1992",
+  "RATES 10% \u2192 12% IN ONE MORNING",
+  "UK TREASURY COST: \u00a33.3B",
+  "SOROS PROFIT: ~$1B"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "trading",
+   "bgDim": 0.6,
+   "text": "One man bet ten billion dollars against Britain.",
+   "say": "One man bet ten billion dollars against Britain.",
+   "hl": [
+    "ten billion"
+   ],
+   "args": {
+    "from": 0,
+    "to": 10,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "B",
+    "label": "BET AGAINST THE BRITISH POUND",
+    "dur": 1.2
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "london",
+   "bgDim": 0.6,
+   "text": "It was 1992, and the pound was locked to German money at a fixed rate.",
+   "say": "It was nineteen ninety two, and the pound was locked to German money at a fixed rate.",
+   "hl": [
+    "1992",
+    "locked"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "chartred",
+   "bgDim": 0.6,
+   "text": "George Soros saw that rate was too high to last, so he bet it would break.",
+   "say": "George Soros saw that rate was too high to last. So he bet it would break.",
+   "hl": [
+    "Soros",
+    "break"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "cash",
+   "bgDim": 0.6,
+   "text": "Britain fought back, spending billions to buy its own currency.",
+   "say": "Britain fought back, spending billions to buy its own currency.",
+   "hl": [
+    "billions"
+   ]
+  },
+  {
+   "visual": "counter",
+   "bg": "clock",
+   "bgDim": 0.6,
+   "text": "On September 16, rates jumped from 10% to 12% in a single morning.",
+   "say": "On September sixteenth, rates jumped from ten percent to twelve percent in a single morning.",
+   "hl": [
+    "12%"
+   ],
+   "args": {
+    "from": 10,
+    "to": 12,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "%",
+    "label": "UK INTEREST RATE, ONE MORNING",
+    "dur": 1.2
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "chartred",
+   "bgDim": 0.6,
+   "text": "Then it announced 15%, and the sellers kept selling.",
+   "say": "Then it announced fifteen percent. And the sellers kept selling.",
+   "hl": [
+    "15%",
+    "kept selling"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "london",
+   "bgDim": 0.6,
+   "text": "By that night, Britain gave up and pulled the pound out of the system.",
+   "say": "By that night, Britain gave up and pulled the pound out of the system.",
+   "hl": [
+    "gave up"
+   ]
+  },
+  {
+   "visual": "counter",
+   "bg": "cash",
+   "bgDim": 0.6,
+   "text": "Soros made about one billion dollars in a single day.",
+   "say": "Soros made about one billion dollars in a single day.",
+   "hl": [
+    "one billion"
+   ],
+   "args": {
+    "from": 0,
+    "to": 1,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "B",
+    "label": "REPORTED PROFIT IN ONE DAY",
+    "dur": 1.2
+   }
+  },
+  {
+   "visual": "question",
+   "bg": "trader",
+   "bgDim": 0.8,
+   "text": "Genius or villain? Tell me below, and",
+   "say": "Genius or villain? Tell me below, and",
+   "hl": [
+    "Genius",
+    "villain"
+   ],
+   "hold": 0.1
+  }
+ ]
+}
