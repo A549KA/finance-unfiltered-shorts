@@ -1,11 +1,11 @@
 # Topic queue (mark DONE with video id)
 - DONE V4WMVg1z8cM pound crash / Soros 1992 (story_pound2; v1 qWwMclhFsO4 private)
-- Nick Leeson & Barings Bank (233-year-old bank, collapsed 1995, sold for GBP 1)
+- DONE m8tfb9ZLQXY Nick Leeson & Barings Bank (story_barings)
 - Why a $1 a day rule becomes a fortune (compound interest personal)
 - How much McDonald's stock to earn $500/month (needs live price + dividend; compute, state assumptions)
 - The 2008 crash in 60s: Lehman Brothers last weekend
 - Dutch tulip mania (1637)
-- Long-Term Capital Management: two Nobel winners lose $4.6B (1998)
+- NEXT (teased in Barings description): Long-Term Capital Management: two Nobel winners lose $4.6B (1998)
 - The man who turned $100 into the Berkshire fortune: Buffett's first stock purchase age 11
 - Why 'Rule of 72' doubles your money
 - Enron in 60s

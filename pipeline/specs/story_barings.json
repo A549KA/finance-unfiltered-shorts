@@ -1,0 +1,179 @@
+{
+ "accent": "#ffd166",
+ "kicker": "MONEY STORIES",
+ "date": "THE 1992 POUND CRASH",
+ "source": "BANK OF ENGLAND ACCOUNT \u00b7 WIKIPEDIA \u00b7 INSIDERTICKER \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "SEPT 16, 1992",
+  "RATES 10% \u2192 12% IN ONE MORNING",
+  "UK TREASURY COST: \u00a33.3B",
+  "SOROS PROFIT: ~$1B"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "trading",
+   "bgDim": 0.3,
+   "bgFrom": 0,
+   "text": "One secret account buried 827 million pounds in losses.",
+   "say": "One secret account buried eight hundred twenty seven million pounds in losses.",
+   "hl": [
+    "secret",
+    "buried"
+   ],
+   "args": {
+    "from": 0,
+    "to": 827,
+    "decimals": 0,
+    "prefix": "\u00a3",
+    "suffix": "M",
+    "label": "HIDDEN IN ONE SECRET ACCOUNT",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "london",
+   "bgDim": 0.3,
+   "bgFrom": 0,
+   "text": "It destroyed a bank that had survived for 233 years.",
+   "say": "It destroyed a bank that had survived for two hundred thirty three years.",
+   "hl": [
+    "destroyed",
+    "233"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "gold_coins",
+   "bgDim": 0.3,
+   "bgFrom": 0,
+   "text": "Barings was founded in 1762, and once banked the British royal family.",
+   "say": "Barings was founded in seventeen sixty two, and once banked the British royal family.",
+   "hl": [
+    "1762",
+    "royal"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "sing",
+   "bgDim": 0.3,
+   "bgFrom": 0,
+   "text": "Then in 1992, it sent a young trader named Nick Leeson to Singapore.",
+   "say": "Then in nineteen ninety two, it sent a young trader named Nick Leeson to Singapore.",
+   "hl": [
+    "Leeson",
+    "Singapore."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "chartred",
+   "bgDim": 0.3,
+   "bgFrom": 0,
+   "text": "He started losing money, so he hid it in a secret account, number 88888.",
+   "say": "He started losing money, so he hid it in a secret account, number eight eight eight eight eight.",
+   "hl": [
+    "hid",
+    "88888."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "trader",
+   "bgDim": 0.35,
+   "bgFrom": 0,
+   "text": "For years, London believed he was making a fortune.",
+   "say": "For years, London believed he was making a fortune.",
+   "hl": [
+    "believed",
+    "fortune."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "trading",
+   "bgDim": 0.3,
+   "bgFrom": 3,
+   "text": "Then in January 1995, an earthquake hit Kobe, Japan, and markets crashed.",
+   "say": "Then in January nineteen ninety five, an earthquake hit Kobe, Japan, and markets crashed.",
+   "hl": [
+    "earthquake",
+    "crashed."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "clock",
+   "bgDim": 0.3,
+   "bgFrom": 0,
+   "text": "Leeson doubled down, betting the market would bounce back.",
+   "say": "Leeson doubled down, betting the market would bounce back.",
+   "hl": [
+    "doubled",
+    "down,"
+   ]
+  },
+  {
+   "visual": "counter",
+   "bg": "chartred",
+   "bgDim": 0.3,
+   "bgFrom": 4,
+   "text": "It didn't. In two months, his hidden losses exploded from 208 million to 827 million pounds.",
+   "say": "It didn't. In two months, his hidden losses exploded, from two hundred eight million, to eight hundred twenty seven million pounds.",
+   "hl": [
+    "exploded"
+   ],
+   "args": {
+    "from": 208,
+    "to": 827,
+    "decimals": 0,
+    "prefix": "\u00a3",
+    "suffix": "M",
+    "label": "HIDDEN LOSSES IN TWO MONTHS",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "counter",
+   "bg": "london",
+   "bgDim": 0.3,
+   "bgFrom": 4,
+   "text": "That was more than the bank's entire capital. Barings collapsed, and was sold for one pound.",
+   "say": "That was more than the bank's entire capital. Barings collapsed, and was sold for one pound.",
+   "hl": [
+    "collapsed,",
+    "one",
+    "pound."
+   ],
+   "args": {
+    "from": 0,
+    "to": 1,
+    "decimals": 0,
+    "prefix": "\u00a3",
+    "suffix": "",
+    "label": "PRICE PAID FOR THE WHOLE BANK",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "question",
+   "bg": "trader",
+   "bgDim": 0.5,
+   "bgFrom": 0,
+   "text": "Rogue trader, or a bank that never checked? Tell me below, and",
+   "say": "Rogue trader, or a bank that never checked? Tell me below, and",
+   "hl": [
+    "Rogue",
+    "never"
+   ],
+   "hold": 0.1
+  }
+ ],
+ "story": true,
+ "gvoice": "Algenib",
+ "music": "/home/claude/remo/music/story1.mp3",
+ "tts_style": "Narrate like a gripping documentary storyteller. Calm, low, confident voice, steady pace, building suspense, with short dramatic pauses at the ellipses: ",
+ "tempo": 1.12
+}
