@@ -11,3 +11,4 @@ Weekly: pull analytics (views, avg view %, subs) per video; double down on the f
 Token check each run (yt.py token()); invalid_grant -> tell user.
 Backup: copy mp4 to n/, spec+meta to pipeline/specs/, secret grep, commit with attribution, push.
 QUOTA: Gemini TTS Tier 1 = 100 requests/DAY per model (429 "generate_requests_per_model_per_day"; resets 00:00 US Pacific ~08:00 UTC). Each scene = 1+ calls; re-voices burn quota (retries capped at 3). Budget ~25 calls per video; max 2-3 videos/day. If 429 daily: wait for reset (send_later), do NOT hammer. A failed scene leaves work/<Name>/sNN.wav.json without wav -> delete that .json before rerun.
+Note: trader.mp4 reused 3x in one video looks repetitive; fetch more variety with pexels.py (people at desks, city skylines, coins) before next videos.

@@ -6,7 +6,8 @@
 - The 2008 crash in 60s: Lehman Brothers last weekend
 - Dutch tulip mania (1637)
 - DONE nbxzN-o-tvA Long-Term Capital Management (story_ltcm)
-- NEXT (teased in LTCM description): Black Monday 1987: Wall Street lost 22% in one day
+- DONE qT1DjQHkbSw Black Monday 1987 (story_blackmonday)
+- NEXT (teased in Black Monday description): The $1 a day rule (personal finance, compute with python, state assumptions)
 - The man who turned $100 into the Berkshire fortune: Buffett's first stock purchase age 11
 - Why 'Rule of 72' doubles your money
 - Enron in 60s

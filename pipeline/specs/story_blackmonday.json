@@ -1,0 +1,178 @@
+{
+ "accent": "#ffd166",
+ "kicker": "MONEY STORIES",
+ "date": "THE 1992 POUND CRASH",
+ "source": "BANK OF ENGLAND ACCOUNT \u00b7 WIKIPEDIA \u00b7 INSIDERTICKER \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "SEPT 16, 1992",
+  "RATES 10% \u2192 12% IN ONE MORNING",
+  "UK TREASURY COST: \u00a33.3B",
+  "SOROS PROFIT: ~$1B"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "trading",
+   "bgDim": 0.3,
+   "bgFrom": 0,
+   "text": "In a single day, the Dow lost 22.6% of its value.",
+   "say": "In a single day, the Dow lost twenty two point six percent of its value.",
+   "hl": [
+    "22.6%",
+    "lost"
+   ],
+   "args": {
+    "from": 0,
+    "to": 22.6,
+    "decimals": 1,
+    "prefix": "",
+    "suffix": "%",
+    "label": "THE DOW, IN ONE DAY",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "chartred",
+   "bgDim": 0.3,
+   "bgFrom": 0,
+   "text": "It is still the biggest one-day drop in the Dow's history.",
+   "say": "It is still the biggest one-day drop in the Dow's history.",
+   "hl": [
+    "biggest",
+    "history."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "clock",
+   "bgDim": 0.3,
+   "bgFrom": 0,
+   "text": "It was Monday, October 19, 1987.",
+   "say": "It was Monday, October nineteenth, nineteen eighty seven.",
+   "hl": [
+    "Monday,",
+    "1987."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "trading",
+   "bgDim": 0.3,
+   "bgFrom": 4,
+   "text": "Stocks had already fallen three days in a row.",
+   "say": "Stocks had already fallen three days in a row.",
+   "hl": [
+    "three",
+    "row."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "trader",
+   "bgDim": 0.35,
+   "bgFrom": 0,
+   "text": "Big investors used a hedge called portfolio insurance, which sold automatically as prices fell.",
+   "say": "Big investors used a hedge called portfolio insurance, which sold automatically as prices fell.",
+   "hl": [
+    "insurance,",
+    "automatically"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "chartred",
+   "bgDim": 0.3,
+   "bgFrom": 3,
+   "text": "So when prices dropped, the selling began, and pushed prices down even more.",
+   "say": "So when prices dropped, the selling began, and pushed prices down even more.",
+   "hl": [
+    "selling",
+    "more."
+   ]
+  },
+  {
+   "visual": "counter",
+   "bg": "trading",
+   "bgDim": 0.3,
+   "bgFrom": 2,
+   "text": "By the close, the Dow was down 508 points.",
+   "say": "By the close, the Dow was down five hundred eight points.",
+   "hl": [
+    "508"
+   ],
+   "args": {
+    "from": 0,
+    "to": 508,
+    "decimals": 0,
+    "prefix": "\u2212",
+    "suffix": "",
+    "label": "POINTS LOST IN ONE SESSION",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "counter",
+   "bg": "trader",
+   "bgDim": 0.4,
+   "bgFrom": 0,
+   "text": "A record 604 million shares changed hands.",
+   "say": "A record six hundred four million shares changed hands.",
+   "hl": [
+    "record",
+    "604"
+   ],
+   "args": {
+    "from": 0,
+    "to": 604,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "M",
+    "label": "SHARES TRADED, A RECORD",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "clock",
+   "bgDim": 0.3,
+   "bgFrom": 3,
+   "text": "Two days later, the Dow bounced back 288 points.",
+   "say": "Two days later, the Dow bounced back two hundred eighty eight points.",
+   "hl": [
+    "bounced",
+    "288"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "london",
+   "bgDim": 0.3,
+   "bgFrom": 2,
+   "text": "Regulators later added circuit breakers, to pause trading when markets fall too fast.",
+   "say": "Regulators later added circuit breakers, to pause trading when markets fall too fast.",
+   "hl": [
+    "circuit",
+    "breakers,"
+   ]
+  },
+  {
+   "visual": "question",
+   "bg": "trader",
+   "bgDim": 0.5,
+   "bgFrom": 0,
+   "text": "Could a crash like that happen again? Tell me below, and",
+   "say": "Could a crash like that happen again? Tell me below, and",
+   "hl": [
+    "crash",
+    "again?"
+   ],
+   "hold": 0.1
+  }
+ ],
+ "story": true,
+ "gvoice": "Algenib",
+ "music": "/home/claude/remo/music/story1.mp3",
+ "tts_style": "Narrate like a gripping documentary storyteller. Calm, low, confident voice, steady pace, building suspense, with short dramatic pauses at the ellipses: ",
+ "tempo": 1.12
+}
