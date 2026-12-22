@@ -1,0 +1,178 @@
+{
+ "accent": "#ffd166",
+ "kicker": "MONEY STORIES",
+ "date": "THE 1992 POUND CRASH",
+ "source": "BANK OF ENGLAND ACCOUNT \u00b7 WIKIPEDIA \u00b7 INSIDERTICKER \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "SEPT 16, 1992",
+  "RATES 10% \u2192 12% IN ONE MORNING",
+  "UK TREASURY COST: \u00a33.3B",
+  "SOROS PROFIT: ~$1B"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "trading",
+   "bgDim": 0.3,
+   "bgFrom": 0,
+   "text": "Two Nobel Prize winners lost 4.6 billion dollars in under four months.",
+   "say": "Two Nobel Prize winners lost four point six billion dollars, in under four months.",
+   "hl": [
+    "Nobel",
+    "4.6"
+   ],
+   "args": {
+    "from": 0,
+    "to": 4.6,
+    "decimals": 1,
+    "prefix": "$",
+    "suffix": "B",
+    "label": "LOST IN LESS THAN FOUR MONTHS",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "trader",
+   "bgDim": 0.35,
+   "bgFrom": 0,
+   "text": "Their hedge fund was called Long-Term Capital Management.",
+   "say": "Their hedge fund was called Long-Term Capital Management.",
+   "hl": [
+    "Long-Term",
+    "Capital"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "gold_coins",
+   "bgDim": 0.3,
+   "bgFrom": 0,
+   "text": "In 1997, two of its partners won the Nobel Prize in economics.",
+   "say": "In nineteen ninety seven, two of its partners won the Nobel Prize in economics.",
+   "hl": [
+    "1997,",
+    "Nobel"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "london",
+   "bgDim": 0.3,
+   "bgFrom": 2,
+   "text": "So banks lined up to lend them money.",
+   "say": "So banks lined up to lend them money.",
+   "hl": [
+    "lined",
+    "money."
+   ]
+  },
+  {
+   "visual": "counter",
+   "bg": "chartred",
+   "bgDim": 0.3,
+   "bgFrom": 0,
+   "text": "With 4.7 billion dollars of their own, they controlled 125 billion dollars of assets.",
+   "say": "With four point seven billion dollars of their own, they controlled a hundred twenty five billion dollars of assets.",
+   "hl": [
+    "controlled",
+    "125"
+   ],
+   "args": {
+    "from": 0,
+    "to": 125,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "B",
+    "label": "ASSETS CONTROLLED",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "clock",
+   "bgDim": 0.3,
+   "bgFrom": 0,
+   "text": "That is 25 times leverage, so one small mistake could wipe them out.",
+   "say": "That is twenty five times leverage, so one small mistake could wipe them out.",
+   "hl": [
+    "leverage,",
+    "wipe"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "trading",
+   "bgDim": 0.3,
+   "bgFrom": 4,
+   "text": "Then on August 17, 1998, Russia defaulted on its debt.",
+   "say": "Then on August seventeenth, nineteen ninety eight, Russia defaulted on its debt.",
+   "hl": [
+    "Russia",
+    "defaulted"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "chartred",
+   "bgDim": 0.3,
+   "bgFrom": 3,
+   "text": "Markets panicked, and all their safe trades went wrong at once.",
+   "say": "Markets panicked, and all their safe trades went wrong at once.",
+   "hl": [
+    "panicked,",
+    "wrong"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "sing",
+   "bgDim": 0.35,
+   "bgFrom": 0,
+   "text": "In less than four months, nearly all their money was gone.",
+   "say": "In less than four months, nearly all their money was gone.",
+   "hl": [
+    "nearly",
+    "gone."
+   ]
+  },
+  {
+   "visual": "counter",
+   "bg": "fed",
+   "bgDim": 0.3,
+   "bgFrom": 0,
+   "text": "The New York Fed organized a 3.6 billion dollar bailout from 14 banks.",
+   "say": "The New York Fed organized a three point six billion dollar bailout, from fourteen banks.",
+   "hl": [
+    "bailout"
+   ],
+   "args": {
+    "from": 0,
+    "to": 3.6,
+    "decimals": 1,
+    "prefix": "$",
+    "suffix": "B",
+    "label": "BAILOUT FROM 14 BANKS",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "question",
+   "bg": "trader",
+   "bgDim": 0.5,
+   "bgFrom": 0,
+   "text": "Genius math, or just reckless? Tell me below, and",
+   "say": "Genius math, or just reckless? Tell me below, and",
+   "hl": [
+    "Genius",
+    "reckless?"
+   ],
+   "hold": 0.1
+  }
+ ],
+ "story": true,
+ "gvoice": "Algenib",
+ "music": "/home/claude/remo/music/story1.mp3",
+ "tts_style": "Narrate like a gripping documentary storyteller. Calm, low, confident voice, steady pace, building suspense, with short dramatic pauses at the ellipses: ",
+ "tempo": 1.12
+}
