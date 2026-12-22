@@ -55,9 +55,9 @@ for i, sc in enumerate(spec["scenes"]):
     p = f"{W}/s{i:02d}.wav"; say = sc.get("say", sc["text"])
     if not os.path.exists(p + ".json") or json.load(open(p + ".json"))["say"] != say:
         best = None
-        for tr in range(5):
+        for tr in range(3):
             try: gemini_tts(say, p, spec.get("gvoice", "Charon"))
-            except Exception as ex: print("tts retry", tr, ex, flush=True); time.sleep(10); continue
+            except Exception as ex: print("tts retry", tr, ex, flush=True); time.sleep(45 if "429" in str(ex) else 10); continue
             a, sr = sf.read(p, dtype="float32"); heard = " ".join(w.word for w in words_of(a, sr))
             if similar(heard, say) or similar(heard, sc['text']): best = heard; break
             print(f"  re-voice {i} (heard: {heard})", flush=True); time.sleep(2)
