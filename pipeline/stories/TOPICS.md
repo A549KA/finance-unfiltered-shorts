@@ -5,14 +5,14 @@
 - How much McDonald's stock to earn $500/month (needs live price + dividend; compute, state assumptions)
 - The 2008 crash in 60s: Lehman Brothers last weekend
 - Dutch tulip mania (1637)
-- NEXT (teased in Barings description): Long-Term Capital Management: two Nobel winners lose $4.6B (1998)
+- DONE nbxzN-o-tvA Long-Term Capital Management (story_ltcm)
+- NEXT (teased in LTCM description): Black Monday 1987: Wall Street lost 22% in one day
 - The man who turned $100 into the Berkshire fortune: Buffett's first stock purchase age 11
 - Why 'Rule of 72' doubles your money
 - Enron in 60s
 - The Hunt brothers try to corner silver (1980)
 - Bitcoin pizza day: 10,000 BTC pizza (2010)
 - What $10,000 in S&P 500 became over 30 years (use real data, Yahoo chart API)
-- Black Monday 1987: -22% in one day
 - South Sea Bubble: Isaac Newton lost a fortune
 - Why wealthy families use trusts (educational, no legal advice)
 - The Nokia/Kodak 'rise and fall' stories
