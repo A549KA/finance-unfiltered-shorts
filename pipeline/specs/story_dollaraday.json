@@ -1,0 +1,166 @@
+{
+ "accent": "#ffd166",
+ "kicker": "MONEY STORIES",
+ "date": "THE 1992 POUND CRASH",
+ "source": "BANK OF ENGLAND ACCOUNT \u00b7 WIKIPEDIA \u00b7 INSIDERTICKER \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "SEPT 16, 1992",
+  "RATES 10% \u2192 12% IN ONE MORNING",
+  "UK TREASURY COST: \u00a33.3B",
+  "SOROS PROFIT: ~$1B"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "gold_coins",
+   "bgDim": 0.35,
+   "bgFrom": 0,
+   "text": "One dollar a day can turn into about $37,000.",
+   "say": "One dollar a day can turn into about thirty seven thousand dollars.",
+   "hl": [
+    "$37,000.",
+    "dollar"
+   ],
+   "args": {
+    "from": 0,
+    "to": 37000,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "",
+    "label": "FROM $1 A DAY, IN 30 YEARS",
+    "dur": 1.8
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "sprout",
+   "bgDim": 0.5,
+   "bgFrom": 0,
+   "text": "It is called the dollar a day rule, and it runs on compound growth.",
+   "say": "It is called the dollar a day rule, and it runs on compound growth.",
+   "hl": [
+    "rule,",
+    "compound"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "sunrise",
+   "bgDim": 0.4,
+   "bgFrom": 0,
+   "text": "That is just 365 dollars a year, about 30 dollars a month.",
+   "say": "That is just three hundred sixty five dollars a year, about thirty dollars a month.",
+   "hl": [
+    "365",
+    "30"
+   ]
+  },
+  {
+   "visual": "counter",
+   "bg": "hourglass",
+   "bgDim": 0.55,
+   "bgFrom": 0,
+   "text": "After 30 years, you would have put in only $10,950.",
+   "say": "After thirty years, you would have put in only ten thousand, nine hundred fifty dollars.",
+   "hl": [
+    "only"
+   ],
+   "args": {
+    "from": 0,
+    "to": 10950,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "",
+    "label": "YOUR TOTAL DEPOSITS, 30 YEARS",
+    "dur": 1.8
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "chartred",
+   "bgDim": 0.4,
+   "bgFrom": 2,
+   "text": "But at a 7% average return, it grows to about $37,000.",
+   "say": "But at a seven percent average return, it grows to about thirty seven thousand dollars.",
+   "hl": [
+    "7%",
+    "$37,000."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "trading",
+   "bgDim": 0.4,
+   "bgFrom": 3,
+   "text": "About 70% of that is growth, not your own money.",
+   "say": "About seventy percent of that is growth, not your own money.",
+   "hl": [
+    "70%",
+    "growth,"
+   ]
+  },
+  {
+   "visual": "counter",
+   "bg": "gold_coins",
+   "bgDim": 0.4,
+   "bgFrom": 3,
+   "text": "Keep going for 40 years, and it nearly hits $80,000.",
+   "say": "Keep going for forty years, and it nearly hits eighty thousand dollars.",
+   "hl": [
+    "40",
+    "80,000."
+   ],
+   "args": {
+    "from": 0,
+    "to": 79800,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "",
+    "label": "AFTER 40 YEARS",
+    "dur": 1.8
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "clock",
+   "bgDim": 0.4,
+   "bgFrom": 2,
+   "text": "Wait ten years to start, and you lose about $42,000.",
+   "say": "Wait ten years to start, and you lose about forty two thousand dollars.",
+   "hl": [
+    "Wait",
+    "$42,000."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "hourglass",
+   "bgDim": 0.55,
+   "bgFrom": 3,
+   "text": "The secret is not how much you invest. It is how long.",
+   "say": "The secret is not how much you invest. It is how long.",
+   "hl": [
+    "not",
+    "long."
+   ]
+  },
+  {
+   "visual": "question",
+   "bg": "sunrise",
+   "bgDim": 0.55,
+   "bgFrom": 3,
+   "text": "Would you start with a dollar a day? Yes or no, tell me below, and",
+   "say": "Would you start with a dollar a day? Yes or no, tell me below, and",
+   "hl": [
+    "Yes",
+    "no,"
+   ],
+   "hold": 0.1
+  }
+ ],
+ "story": true,
+ "gvoice": "Algenib",
+ "music": "/home/claude/remo/music/story1.mp3",
+ "tts_style": "Narrate like a gripping documentary storyteller. Calm, low, confident voice, steady pace, building suspense, with short dramatic pauses at the ellipses: ",
+ "tempo": 1.12
+}
