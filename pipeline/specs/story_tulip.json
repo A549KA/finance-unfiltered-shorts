@@ -1,0 +1,149 @@
+{
+ "accent": "#ffd166",
+ "kicker": "MONEY STORIES",
+ "date": "THE 1992 POUND CRASH",
+ "source": "BANK OF ENGLAND ACCOUNT \u00b7 WIKIPEDIA \u00b7 INSIDERTICKER \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "SEPT 16, 1992",
+  "RATES 10% \u2192 12% IN ONE MORNING",
+  "UK TREASURY COST: \u00a33.3B",
+  "SOROS PROFIT: ~$1B"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "sprout",
+   "bgDim": 0.5,
+   "bgFrom": 0,
+   "text": "One tulip bulb reportedly cost 10,000 guilders.",
+   "say": "One tulip bulb reportedly cost ten thousand guilders.",
+   "hl": [
+    "reportedly",
+    "10,000"
+   ],
+   "args": {
+    "from": 0,
+    "to": 10000,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "",
+    "label": "ONE BULB, IN GUILDERS",
+    "dur": 1.8
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "gold_coins",
+   "bgDim": 0.4,
+   "bgFrom": 5,
+   "text": "That is about the price of a grand canal house in Amsterdam.",
+   "say": "That is about the price of a grand canal house in Amsterdam.",
+   "hl": [
+    "canal",
+    "house"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "clock",
+   "bgDim": 0.4,
+   "bgFrom": 0,
+   "text": "A skilled craftsman earned around 300 guilders a year.",
+   "say": "A skilled craftsman earned around three hundred guilders a year.",
+   "hl": [
+    "300",
+    "year."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "sunrise",
+   "bgDim": 0.4,
+   "bgFrom": 2,
+   "text": "This was the 1630s, and Dutch traders were trading contracts for bulbs still in the ground.",
+   "say": "This was the sixteen thirties, and Dutch traders were trading contracts for bulbs still in the ground.",
+   "hl": [
+    "contracts",
+    "ground."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "chartred",
+   "bgDim": 0.4,
+   "bgFrom": 1,
+   "text": "For three years, prices kept rising, and everyone wanted in.",
+   "say": "For three years, prices kept rising, and everyone wanted in.",
+   "hl": [
+    "rising,",
+    "everyone"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "hourglass",
+   "bgDim": 0.55,
+   "bgFrom": 0,
+   "text": "Then on February 3, 1637, an auction in Haarlem found no buyers.",
+   "say": "Then on February third, sixteen thirty seven, an auction in Haarlem found no buyers.",
+   "hl": [
+    "1637,",
+    "no"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "trading",
+   "bgDim": 0.4,
+   "bgFrom": 2,
+   "text": "Prices collapsed, and many contracts were never paid.",
+   "say": "Prices collapsed, and many contracts were never paid.",
+   "hl": [
+    "collapsed,",
+    "never"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "clock",
+   "bgDim": 0.4,
+   "bgFrom": 1,
+   "text": "But here is the twist: historians found far fewer ruined investors than the legend says.",
+   "say": "But here is the twist: historians found far fewer ruined investors than the legend says.",
+   "hl": [
+    "twist:",
+    "fewer"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "sprout",
+   "bgDim": 0.55,
+   "bgFrom": 3,
+   "text": "Still, the pattern is familiar: prices rise because people expect them to rise.",
+   "say": "Still, the pattern is familiar: prices rise because people expect them to rise.",
+   "hl": [
+    "familiar:",
+    "expect"
+   ]
+  },
+  {
+   "visual": "question",
+   "bg": "sunrise",
+   "bgDim": 0.55,
+   "bgFrom": 3,
+   "text": "Is there a tulip mania today? Yes or no, tell me below, and",
+   "say": "Is there a tulip mania today? Yes or no, tell me below, and",
+   "hl": [
+    "tulip",
+    "today?"
+   ],
+   "hold": 0.1
+  }
+ ],
+ "story": true,
+ "gvoice": "Algenib",
+ "music": "/home/claude/remo/music/story1.mp3",
+ "tts_style": "Narrate like a gripping documentary storyteller. Calm, low, confident voice, steady pace, building suspense, with short dramatic pauses at the ellipses: ",
+ "tempo": 1.12
+}

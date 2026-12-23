@@ -8,7 +8,8 @@
 - DONE nbxzN-o-tvA Long-Term Capital Management (story_ltcm)
 - DONE qT1DjQHkbSw Black Monday 1987 (story_blackmonday)
 - DONE YCb_KtsFid8 $1 a day rule (story_dollaraday)
-- NEXT (teased in $1 a day description): Dutch tulip mania (1637)
+- DONE kRZlz-xsBbE Dutch tulip mania (story_tulip)
+- NEXT (teased in tulip description): Bitcoin Pizza Day: 10,000 BTC for two pizzas (2010)
 - The man who turned $100 into the Berkshire fortune: Buffett's first stock purchase age 11
 - Why 'Rule of 72' doubles your money
 - Enron in 60s
