@@ -20,3 +20,4 @@
 - Why wealthy families use trusts (educational, no legal advice)
 - The Nokia/Kodak 'rise and fall' stories
 DONE Bitcoin Pizza Ek6IXUn2Jz0
+DONE Rule of 72 (story_r72). NEXT: Lehman 2008 weekend (teased)

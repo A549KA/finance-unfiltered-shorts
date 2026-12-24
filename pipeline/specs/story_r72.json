@@ -1,0 +1,153 @@
+{
+ "accent": "#ffd166",
+ "kicker": "MONEY STORIES",
+ "date": "THE 1992 POUND CRASH",
+ "source": "BANK OF ENGLAND ACCOUNT \u00b7 WIKIPEDIA \u00b7 INSIDERTICKER \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "SEPT 16, 1992",
+  "RATES 10% \u2192 12% IN ONE MORNING",
+  "UK TREASURY COST: \u00a33.3B",
+  "SOROS PROFIT: ~$1B"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "gold_coins",
+   "bgDim": 0.4,
+   "bgFrom": 0,
+   "text": "Divide 72 by your return. That's when your money doubles.",
+   "say": "Divide 72 by your return. That's when your money doubles.",
+   "hl": [
+    "72",
+    "doubles."
+   ],
+   "args": {
+    "from": 0,
+    "to": 72,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "",
+    "label": "THE RULE OF 72",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "trading",
+   "bgDim": 0.42,
+   "bgFrom": 1,
+   "text": "At 7 percent a year, 72 divided by 7 is about 10 years.",
+   "say": "At seven percent a year, seventy two divided by seven is about ten years.",
+   "hl": [
+    "7",
+    "10"
+   ]
+  },
+  {
+   "visual": "counter",
+   "bg": "sprout",
+   "bgDim": 0.4,
+   "bgFrom": 0,
+   "text": "So 10,000 dollars becomes 20,000 in a decade.",
+   "say": "So ten thousand dollars becomes twenty thousand in a decade.",
+   "hl": [
+    "20,000"
+   ],
+   "args": {
+    "from": 10000,
+    "to": 20000,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "",
+    "label": "AFTER ABOUT 10 YEARS",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "hourglass",
+   "bgDim": 0.42,
+   "bgFrom": 1,
+   "text": "Then it doubles again, and again, with no extra effort.",
+   "say": "Then it doubles again, and again, with no extra effort.",
+   "hl": [
+    "again,",
+    "again,"
+   ]
+  },
+  {
+   "visual": "counter",
+   "bg": "sunrise",
+   "bgDim": 0.4,
+   "bgFrom": 2,
+   "text": "After 30 years at 7 percent, it is about 76,000 dollars.",
+   "say": "After thirty years at seven percent, it is about seventy six thousand dollars.",
+   "hl": [
+    "76,000"
+   ],
+   "args": {
+    "from": 10000,
+    "to": 76000,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "",
+    "label": "AFTER 30 YEARS AT 7%",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "office_empty",
+   "bgDim": 0.42,
+   "bgFrom": 1,
+   "text": "At 3 percent, a savings account takes 24 years to double.",
+   "say": "At three percent, a savings account takes twenty four years to double.",
+   "hl": [
+    "3",
+    "24"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "chartred",
+   "bgDim": 0.42,
+   "bgFrom": 2,
+   "text": "Same money, same patience, but the return decides everything.",
+   "say": "Same money, same patience, but the return decides everything.",
+   "hl": [
+    "return",
+    "everything."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "clock",
+   "bgDim": 0.42,
+   "bgFrom": 1,
+   "text": "It's an estimate, and real returns are never steady. Not financial advice.",
+   "say": "It's an estimate, and real returns are never steady. Not financial advice.",
+   "hl": [
+    "estimate,",
+    "never"
+   ]
+  },
+  {
+   "visual": "question",
+   "bg": "trader",
+   "bgDim": 0.55,
+   "bgFrom": 3,
+   "text": "What return are you earning right now? Tell me below, and",
+   "say": "What return are you earning right now? Tell me below, and",
+   "hl": [
+    "return",
+    "below,"
+   ],
+   "hold": 0.1
+  }
+ ],
+ "story": true,
+ "gvoice": "Algenib",
+ "music": "/home/claude/remo/music/story1.mp3",
+ "tts_style": "Narrate like a gripping documentary storyteller. Calm, low, confident voice, steady pace, building suspense, with short dramatic pauses at the ellipses: ",
+ "tempo": 1.12
+}
