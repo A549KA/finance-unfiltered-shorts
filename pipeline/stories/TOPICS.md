@@ -19,3 +19,4 @@
 - South Sea Bubble: Isaac Newton lost a fortune
 - Why wealthy families use trusts (educational, no legal advice)
 - The Nokia/Kodak 'rise and fall' stories
+DONE Bitcoin Pizza Ek6IXUn2Jz0

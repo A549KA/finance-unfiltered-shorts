@@ -1,0 +1,165 @@
+{
+ "accent": "#ffd166",
+ "kicker": "MONEY STORIES",
+ "date": "THE 1992 POUND CRASH",
+ "source": "BANK OF ENGLAND ACCOUNT \u00b7 WIKIPEDIA \u00b7 INSIDERTICKER \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "SEPT 16, 1992",
+  "RATES 10% \u2192 12% IN ONE MORNING",
+  "UK TREASURY COST: \u00a33.3B",
+  "SOROS PROFIT: ~$1B"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "btc_coins",
+   "bgDim": 0.4,
+   "bgFrom": 0,
+   "text": "Two pizzas once cost 10,000 bitcoin.",
+   "say": "Two pizzas once cost ten thousand bitcoin.",
+   "hl": [
+    "pizzas",
+    "10,000"
+   ],
+   "args": {
+    "from": 0,
+    "to": 10000,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "",
+    "label": "PAID FOR TWO PIZZAS",
+    "dur": 1.8
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "servers",
+   "bgDim": 0.45,
+   "bgFrom": 0,
+   "text": "On May 22, 2010, a programmer named Laszlo Hanyecz made the deal.",
+   "say": "On May twenty second, twenty ten, a programmer named Laszlo Hanyecz made the deal.",
+   "hl": [
+    "2010,",
+    "Hanyecz"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "designer",
+   "bgDim": 0.45,
+   "bgFrom": 0,
+   "text": "He posted online, offering 10,000 bitcoin to anyone who would deliver two pizzas.",
+   "say": "He posted online, offering ten thousand bitcoin to anyone who would deliver two pizzas.",
+   "hl": [
+    "10,000",
+    "pizzas."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "grocery",
+   "bgDim": 0.45,
+   "bgFrom": 0,
+   "text": "Someone took the offer, ordered the pizzas, and got the coins.",
+   "say": "Someone took the offer, ordered the pizzas, and got the coins.",
+   "hl": [
+    "took",
+    "coins."
+   ]
+  },
+  {
+   "visual": "counter",
+   "bg": "gold_coins",
+   "bgDim": 0.4,
+   "bgFrom": 2,
+   "text": "At the time, those coins were worth about $41.",
+   "say": "At the time, those coins were worth about forty one dollars.",
+   "hl": [
+    "$41."
+   ],
+   "args": {
+    "from": 0,
+    "to": 41,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "",
+    "label": "VALUE AT THE TIME",
+    "dur": 1.8
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "card",
+   "bgDim": 0.45,
+   "bgFrom": 0,
+   "text": "It was the first known real-world purchase made with bitcoin.",
+   "say": "It was the first known real-world purchase made with bitcoin.",
+   "hl": [
+    "first",
+    "bitcoin."
+   ]
+  },
+  {
+   "visual": "counter",
+   "bg": "btc_coins",
+   "bgDim": 0.4,
+   "bgFrom": 3,
+   "text": "At around 46,000 dollars per bitcoin, those coins are now worth roughly 460 million dollars.",
+   "say": "At around forty six thousand dollars per bitcoin, those coins are now worth roughly four hundred sixty million dollars.",
+   "hl": [
+    "460"
+   ],
+   "args": {
+    "from": 0,
+    "to": 460,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "M",
+    "label": "WORTH NOW, ROUGHLY",
+    "dur": 1.8
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "trading",
+   "bgDim": 0.4,
+   "bgFrom": 3,
+   "text": "Many call it the most expensive pizza in history.",
+   "say": "Many call it the most expensive pizza in history.",
+   "hl": [
+    "most",
+    "expensive"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "chartred",
+   "bgDim": 0.4,
+   "bgFrom": 2,
+   "text": "But bitcoin swings wildly, so that value changes every single day.",
+   "say": "But bitcoin swings wildly, so that value changes every single day.",
+   "hl": [
+    "swings",
+    "wildly,"
+   ]
+  },
+  {
+   "visual": "question",
+   "bg": "sunrise",
+   "bgDim": 0.55,
+   "bgFrom": 3,
+   "text": "Would you have spent the bitcoin on pizza? Yes or no, tell me below, and",
+   "say": "Would you have spent the bitcoin on pizza? Yes or no, tell me below, and",
+   "hl": [
+    "Yes",
+    "no,"
+   ],
+   "hold": 0.1
+  }
+ ],
+ "story": true,
+ "gvoice": "Algenib",
+ "music": "/home/claude/remo/music/story1.mp3",
+ "tts_style": "Narrate like a gripping documentary storyteller. Calm, low, confident voice, steady pace, building suspense, with short dramatic pauses at the ellipses: ",
+ "tempo": 1.12
+}
