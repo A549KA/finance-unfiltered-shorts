@@ -1,0 +1,158 @@
+{
+ "accent": "#ff6b57",
+ "kicker": "MONEY STORIES",
+ "date": "THE 1992 POUND CRASH",
+ "source": "BANK OF ENGLAND ACCOUNT \u00b7 WIKIPEDIA \u00b7 INSIDERTICKER \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "SEPT 16, 1992",
+  "RATES 10% \u2192 12% IN ONE MORNING",
+  "UK TREASURY COST: \u00a33.3B",
+  "SOROS PROFIT: ~$1B"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "chartred",
+   "bgDim": 0.4,
+   "bgFrom": 0,
+   "text": "One weekend. A $639 billion bank collapsed.",
+   "say": "One weekend. A six hundred thirty nine billion dollar bank collapsed.",
+   "hl": [
+    "$639",
+    "collapsed."
+   ],
+   "args": {
+    "from": 0,
+    "to": 639,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "B",
+    "label": "LARGEST BANKRUPTCY EVER",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "hourglass",
+   "bgDim": 0.42,
+   "bgFrom": 0,
+   "text": "Lehman Brothers was 158 years old. It had survived the Great Depression.",
+   "say": "Lehman Brothers was 158 years old. It had survived the Great Depression.",
+   "hl": [
+    "158",
+    "Depression."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "office_empty",
+   "bgDim": 0.42,
+   "bgFrom": 1,
+   "text": "But it had borrowed heavily on mortgage bets that were going bad.",
+   "say": "But it had borrowed heavily on mortgage bets that were going bad.",
+   "hl": [
+    "borrowed",
+    "bad."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "nycnight",
+   "bgDim": 0.42,
+   "bgFrom": 0,
+   "text": "On Friday, September 12, Wall Street's bosses were summoned to the New York Fed.",
+   "say": "On Friday, September 12, Wall Street's bosses were summoned to the New York Fed.",
+   "hl": [
+    "Friday,",
+    "Fed."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "boardroom",
+   "bgDim": 0.42,
+   "bgFrom": 1,
+   "text": "Their mission: find a rescue before the markets opened Monday.",
+   "say": "Their mission: find a rescue before the markets opened Monday.",
+   "hl": [
+    "rescue",
+    "Monday."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "london",
+   "bgDim": 0.42,
+   "bgFrom": 1,
+   "text": "A British bank, Barclays, nearly bought Lehman, but UK regulators blocked the deal.",
+   "say": "A British bank, Barclays, nearly bought Lehman, but UK regulators blocked the deal.",
+   "hl": [
+    "Barclays,",
+    "blocked"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "clock",
+   "bgDim": 0.42,
+   "bgFrom": 2,
+   "text": "At 1:45 Monday morning, Lehman filed for bankruptcy.",
+   "say": "At one forty five Monday morning, Lehman filed for bankruptcy.",
+   "hl": [
+    "1:45",
+    "bankruptcy."
+   ]
+  },
+  {
+   "visual": "counter",
+   "bg": "rainstreet",
+   "bgDim": 0.42,
+   "bgFrom": 0,
+   "text": "That day the Dow fell 504 points, and panic spread around the world.",
+   "say": "That day the Dow fell five hundred and four points, and panic spread around the world.",
+   "hl": [
+    "504",
+    "panic"
+   ],
+   "args": {
+    "from": 0,
+    "to": 504,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "",
+    "label": "DOW POINTS LOST",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "trading",
+   "bgDim": 0.42,
+   "bgFrom": 2,
+   "text": "It is still the largest bankruptcy in US history.",
+   "say": "It is still the largest bankruptcy in US history.",
+   "hl": [
+    "still",
+    "largest"
+   ]
+  },
+  {
+   "visual": "question",
+   "bg": "sunrise",
+   "bgDim": 0.55,
+   "bgFrom": 3,
+   "text": "Should the government have saved Lehman? Yes or no, tell me below, and",
+   "say": "Should the government have saved Lehman? Yes or no, tell me below, and",
+   "hl": [
+    "Yes",
+    "no,"
+   ],
+   "hold": 0.1
+  }
+ ],
+ "story": true,
+ "gvoice": "Orus",
+ "music": "/home/claude/remo/music/story2.mp3",
+ "tts_style": "Narrate like a tense true-crime podcast host. Low, urgent, intimate voice, steady pace, short dramatic pauses after each sentence: ",
+ "tempo": 1.1
+}
