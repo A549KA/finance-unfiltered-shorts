@@ -22,3 +22,4 @@
 DONE Bitcoin Pizza Ek6IXUn2Jz0
 DONE Rule of 72 (story_r72). NEXT: Lehman 2008 weekend (teased)
 DONE Lehman 2008 (story_lehman, voice Orus, music story2). NEXT: Buffett first stock age 11
+DONE Buffett first stock (story_buffett, voice Puck, music story3). NEXT: Hunt brothers silver 1980

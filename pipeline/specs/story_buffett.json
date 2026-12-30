@@ -1,0 +1,144 @@
+{
+ "accent": "#6ee7a8",
+ "kicker": "MONEY STORIES",
+ "date": "THE 1992 POUND CRASH",
+ "source": "BANK OF ENGLAND ACCOUNT \u00b7 WIKIPEDIA \u00b7 INSIDERTICKER \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "SEPT 16, 1992",
+  "RATES 10% \u2192 12% IN ONE MORNING",
+  "UK TREASURY COST: \u00a33.3B",
+  "SOROS PROFIT: ~$1B"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "gold_coins",
+   "bgDim": 0.4,
+   "bgFrom": 0,
+   "text": "Buffett's first trade made $6. Patience would have made nearly $500.",
+   "say": "Buffett's first trade made six dollars. Patience would have made nearly five hundred.",
+   "hl": [
+    "$6.",
+    "$500."
+   ],
+   "args": {
+    "from": 6,
+    "to": 486,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "",
+    "label": "IF HE HAD WAITED",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "boybike",
+   "bgDim": 0.42,
+   "bgFrom": 0,
+   "text": "Warren Buffett was just 11 years old.",
+   "say": "Warren Buffett was just 11 years old.",
+   "hl": [
+    "11"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "trading",
+   "bgDim": 0.42,
+   "bgFrom": 2,
+   "text": "He bought three shares of Cities Service Preferred at $38 each.",
+   "say": "He bought three shares of Cities Service Preferred at $38 each.",
+   "hl": [
+    "three",
+    "$38"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "chartred",
+   "bgDim": 0.42,
+   "bgFrom": 2,
+   "text": "The price soon fell to $27. His sister Doris, who bought three shares too, shared the loss.",
+   "say": "The price soon fell to $27. His sister Doris, who bought three shares too, shared the loss.",
+   "hl": [
+    "$27.",
+    "loss."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "clock",
+   "bgDim": 0.42,
+   "bgFrom": 1,
+   "text": "When it climbed back to $40, he sold, for a profit of about $6.",
+   "say": "When it climbed back to $40, he sold, for a profit of about $6.",
+   "hl": [
+    "$40,",
+    "$6."
+   ]
+  },
+  {
+   "visual": "counter",
+   "bg": "tree",
+   "bgDim": 0.4,
+   "bgFrom": 1,
+   "text": "Then the stock kept climbing, all the way to about $200 a share.",
+   "say": "Then the stock kept climbing, all the way to about $200 a share.",
+   "hl": [
+    "$200"
+   ],
+   "args": {
+    "from": 40,
+    "to": 200,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "",
+    "label": "PRICE AFTER HE SOLD",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "sprout",
+   "bgDim": 0.42,
+   "bgFrom": 1,
+   "text": "Buffett has since cited it as a lesson in patience.",
+   "say": "Buffett has since cited it as a lesson in patience.",
+   "hl": [
+    "lesson",
+    "patience."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "sunrise",
+   "bgDim": 0.42,
+   "bgFrom": 1,
+   "text": "Today he is worth more than 140 billion dollars.",
+   "say": "Today he is worth more than 140 billion dollars.",
+   "hl": [
+    "140",
+    "billion"
+   ]
+  },
+  {
+   "visual": "question",
+   "bg": "growth",
+   "bgDim": 0.55,
+   "bgFrom": 2,
+   "text": "Would you have sold at $40, or held on? Sell or hold, tell me below, and",
+   "say": "Would you have sold at forty dollars, or held on? Sell or hold, tell me below, and",
+   "hl": [
+    "sold",
+    "held"
+   ],
+   "hold": 0.1
+  }
+ ],
+ "story": true,
+ "gvoice": "Puck",
+ "music": "/home/claude/remo/music/story3.mp3",
+ "tts_style": "Say in a warm, friendly storytelling voice with a steady pace: ",
+ "tempo": 1.08
+}
