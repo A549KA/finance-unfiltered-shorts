@@ -1,0 +1,158 @@
+{
+ "accent": "#ffb02e",
+ "kicker": "MONEY STORIES",
+ "date": "THE 1992 POUND CRASH",
+ "source": "BANK OF ENGLAND ACCOUNT \u00b7 WIKIPEDIA \u00b7 INSIDERTICKER \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "SEPT 16, 1992",
+  "RATES 10% \u2192 12% IN ONE MORNING",
+  "UK TREASURY COST: \u00a33.3B",
+  "SOROS PROFIT: ~$1B"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "silverbars",
+   "bgDim": 0.4,
+   "bgFrom": 0,
+   "text": "Two brothers pushed silver from $6 to nearly $50. Then it collapsed.",
+   "say": "Two brothers pushed silver from six dollars to nearly fifty. Then it collapsed.",
+   "hl": [
+    "$6",
+    "$50."
+   ],
+   "args": {
+    "from": 6,
+    "to": 50,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "",
+    "label": "SILVER PRICE PER OUNCE",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "oilsun",
+   "bgDim": 0.42,
+   "bgFrom": 1,
+   "text": "Nelson Bunker Hunt and Herbert Hunt were Texas oil heirs.",
+   "say": "Nelson Bunker Hunt and Herbert Hunt were Texas oil heirs.",
+   "hl": [
+    "Texas",
+    "heirs."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "gold_bars",
+   "bgDim": 0.42,
+   "bgFrom": 0,
+   "text": "They bought huge amounts of silver, much of it with borrowed money.",
+   "say": "They bought huge amounts of silver, much of it with borrowed money.",
+   "hl": [
+    "huge",
+    "borrowed"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "chartred",
+   "bgDim": 0.42,
+   "bgFrom": 1,
+   "text": "Silver rose from about $6 in early 1979 to nearly $50 by January 1980.",
+   "say": "Silver rose from about six dollars in early 1979 to nearly fifty dollars by January 1980.",
+   "hl": [
+    "$6",
+    "$50"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "trading",
+   "bgDim": 0.42,
+   "bgFrom": 1,
+   "text": "Then exchanges raised margin requirements and regulators tightened the rules.",
+   "say": "Then exchanges raised margin requirements and regulators tightened the rules.",
+   "hl": [
+    "margin",
+    "rules."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "phone",
+   "bgDim": 0.42,
+   "bgFrom": 0,
+   "text": "On March 27, 1980, the Hunts could not meet a margin call.",
+   "say": "On March 27, 1980, the Hunts could not meet a margin call.",
+   "hl": [
+    "March",
+    "margin"
+   ]
+  },
+  {
+   "visual": "counter",
+   "bg": "nycnight",
+   "bgDim": 0.4,
+   "bgFrom": 1,
+   "text": "Silver crashed to $10.80 that day, now called Silver Thursday.",
+   "say": "Silver crashed to ten dollars and eighty cents that day, now called Silver Thursday.",
+   "hl": [
+    "$10.80",
+    "Thursday."
+   ],
+   "args": {
+    "from": 50,
+    "to": 10.8,
+    "decimals": 1,
+    "prefix": "$",
+    "suffix": "",
+    "label": "SILVER THURSDAY CLOSE",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "office_empty",
+   "bgDim": 0.42,
+   "bgFrom": 1,
+   "text": "The Hunts lost well over a billion dollars.",
+   "say": "The Hunts lost well over a billion dollars.",
+   "hl": [
+    "billion",
+    "dollars."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "hourglass",
+   "bgDim": 0.42,
+   "bgFrom": 2,
+   "text": "The lesson: a market can look unstoppable until borrowed money runs out.",
+   "say": "The lesson: a market can look unstoppable until borrowed money runs out.",
+   "hl": [
+    "unstoppable",
+    "borrowed"
+   ]
+  },
+  {
+   "visual": "question",
+   "bg": "sunrise",
+   "bgDim": 0.55,
+   "bgFrom": 3,
+   "text": "Would you have joined the silver rush? Yes or no, tell me below, and",
+   "say": "Would you have joined the silver rush, yes or no? Tell me below, and",
+   "hl": [
+    "Yes",
+    "no,"
+   ],
+   "hold": 0.1
+  }
+ ],
+ "story": true,
+ "gvoice": "Kore",
+ "music": "/home/claude/remo/music/story4.mp3",
+ "tts_style": "Say in a confident, gripping documentary voice with a steady pace: ",
+ "tempo": 1.1
+}
