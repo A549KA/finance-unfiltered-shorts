@@ -24,3 +24,4 @@ DONE Rule of 72 (story_r72). NEXT: Lehman 2008 weekend (teased)
 DONE Lehman 2008 (story_lehman, voice Orus, music story2). NEXT: Buffett first stock age 11
 DONE Buffett first stock (story_buffett, voice Puck, music story3). NEXT: Hunt brothers silver 1980
 DONE Hunt silver 1980 (story_silver, voice Kore, music story4; Gemini TTS refuses 'silver in 1979?' wording -> OTHER; avoid oil.mp4 (Brazil flag) and gas.mp4 (BP logo)). NEXT: S&P 500 $10,000 over 30 years (real data)
+DONE S&P500 $10k 30y (story_sp500, voice Fenrir, music story5; Fenrir TTS rejects some loss wording e.g. 'it fell ... in a single year' and 'in the S and P five hundred in 1996' -> use 'invested in' / 'dropped'). NEXT: South Sea Bubble (Newton)
