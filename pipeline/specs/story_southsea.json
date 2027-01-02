@@ -1,0 +1,146 @@
+{
+ "accent": "#c792ff",
+ "kicker": "MONEY STORIES",
+ "date": "THE 1992 POUND CRASH",
+ "source": "BANK OF ENGLAND ACCOUNT \u00b7 WIKIPEDIA \u00b7 INSIDERTICKER \u00b7 B-ROLL: PEXELS",
+ "ticker": [
+  "SEPT 16, 1992",
+  "RATES 10% \u2192 12% IN ONE MORNING",
+  "UK TREASURY COST: \u00a33.3B",
+  "SOROS PROFIT: ~$1B"
+ ],
+ "scenes": [
+  {
+   "visual": "counter",
+   "bg": "stars",
+   "bgDim": 0.4,
+   "bgFrom": 0,
+   "text": "Isaac Newton reportedly lost about \u00a320,000 on one stock.",
+   "say": "Isaac Newton reportedly lost about twenty thousand pounds on one stock.",
+   "hl": [
+    "Newton",
+    "\u00a320,000"
+   ],
+   "args": {
+    "from": 0,
+    "to": 20000,
+    "decimals": 0,
+    "prefix": "\u00a3",
+    "suffix": "",
+    "label": "NEWTON, REPORTEDLY",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "ship",
+   "bgDim": 0.42,
+   "bgFrom": 1,
+   "text": "The stock was the South Sea Company, which held a trading monopoly with Spanish South America.",
+   "say": "The stock was the South Sea Company, which held a trading monopoly with Spanish South America.",
+   "hl": [
+    "South",
+    "monopoly"
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "candle",
+   "bgDim": 0.42,
+   "bgFrom": 1,
+   "text": "In January 1720, its shares cost about \u00a3128.",
+   "say": "In January 1720, its shares cost about one hundred twenty eight pounds.",
+   "hl": [
+    "January",
+    "\u00a3128."
+   ]
+  },
+  {
+   "visual": "counter",
+   "bg": "london",
+   "bgDim": 0.4,
+   "bgFrom": 2,
+   "text": "By summer, they had soared to nearly \u00a31,000.",
+   "say": "By summer, they had soared to nearly one thousand pounds.",
+   "hl": [
+    "soared",
+    "\u00a31,000."
+   ],
+   "args": {
+    "from": 128,
+    "to": 1000,
+    "decimals": 0,
+    "prefix": "\u00a3",
+    "suffix": "",
+    "label": "SHARE PRICE, SUMMER 1720",
+    "dur": 1.6
+   }
+  },
+  {
+   "visual": "none",
+   "bg": "hourglass",
+   "bgDim": 0.42,
+   "bgFrom": 1,
+   "text": "Newton sold early and made a profit.",
+   "say": "Newton sold early and made a profit.",
+   "hl": [
+    "sold",
+    "profit."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "sunrise",
+   "bgDim": 0.42,
+   "bgFrom": 2,
+   "text": "But the price kept rising, so he bought back in near the top.",
+   "say": "But the price kept rising, so he bought back in near the top.",
+   "hl": [
+    "kept",
+    "top."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "chartred",
+   "bgDim": 0.42,
+   "bgFrom": 2,
+   "text": "By December, the shares had dropped to about \u00a3124.",
+   "say": "By December, the shares had dropped to about one hundred twenty four pounds.",
+   "hl": [
+    "December,",
+    "\u00a3124."
+   ]
+  },
+  {
+   "visual": "none",
+   "bg": "stars",
+   "bgDim": 0.42,
+   "bgFrom": 1,
+   "text": "He reportedly said: I can calculate the motions of the heavenly bodies, but not the madness of people.",
+   "say": "He reportedly said: I can calculate the motions of the heavenly bodies, but not the madness of people.",
+   "hl": [
+    "calculate",
+    "madness"
+   ]
+  },
+  {
+   "visual": "question",
+   "bg": "ship",
+   "bgDim": 0.55,
+   "bgFrom": 3,
+   "text": "Would you have bought back in? Yes or no, tell me below, and",
+   "say": "Would you have bought back in? Yes or no? Tell me below, and",
+   "hl": [
+    "Yes",
+    "no,"
+   ],
+   "hold": 0.1
+  }
+ ],
+ "story": true,
+ "gvoice": "Leda",
+ "music": "/home/claude/remo/music/story6.mp3",
+ "tts_style": "Say in a calm, intriguing storytelling voice with a steady pace: ",
+ "tempo": 1.08
+}
